@@ -127,6 +127,19 @@ li { margin-bottom: 0.7rem; }
 ul > br { display: none; }
 li::marker { color: var(--muted); }
 
+/* Publication counters (J3, J2, J1 ...): labels are set by tabs.js, newest gets the highest number */
+ul.pub-list { list-style: none; padding-left: 3rem; }
+ul.pub-list > li { position: relative; }
+ul.pub-list > li::before {
+  content: attr(data-label);
+  position: absolute;
+  left: -3rem;
+  width: 2.5rem;
+  text-align: right;
+  color: var(--muted);
+  font-weight: 600;
+}
+
 b, strong { font-weight: 600; }
 
 td, th {
@@ -231,6 +244,7 @@ a:active { color: var(--highlight); }
  * EXPANDABLE PANELS (BibTeX / Abstract)
  ********************************************/
 .content {
+  position: relative;
   margin: 8px 0 6px 0;
   padding: 12px 16px;
   background: var(--surface-2);
@@ -241,6 +255,24 @@ a:active { color: var(--highlight); }
   font-size: 1.45rem;
   line-height: 1.6;
 }
+
+/* one-click copy button in the top-right corner of each BibTeX / Abstract panel */
+.copy-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 10px;
+  font-size: 1.15rem;
+  font-family: inherit;
+  color: var(--accent);
+  background: var(--surface-2);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.copy-btn:hover { background: var(--accent-soft); }
+.copy-btn.copied { color: #fff; background: var(--accent); }
+.content.has-copy { padding-right: 76px; }
 
 .content pre {
   margin: 0;

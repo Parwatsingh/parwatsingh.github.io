@@ -98,3 +98,49 @@
   });
   window.addEventListener("hashchange", function () { show(location.hash, true); });
 })();
+
+// Number publications per list: the oldest paper is J1/C1, the newest gets the highest number.
+document.querySelectorAll("ul.pub-list").forEach(function (list) {
+  var items = list.querySelectorAll(":scope > li");
+  items.forEach(function (li, i) {
+    li.setAttribute("data-label", list.dataset.prefix + (items.length - i));
+  });
+});
+
+// One-click "Copy" button on every BibTeX and Abstract panel.
+(function () {
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } finally { document.body.removeChild(ta); }
+    return Promise.resolve();
+  }
+
+  document.querySelectorAll('div.content[id$="-bib-file"], div.content[id^="abstract"]').forEach(function (panel) {
+    var isBib = panel.id.slice(-9) === "-bib-file";
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "copy-btn";
+    btn.textContent = "Copy";
+    btn.title = isBib ? "Copy BibTeX" : "Copy abstract";
+    btn.addEventListener("click", function () {
+      var src = isBib ? panel.querySelector("pre") : panel;
+      var text = isBib
+        ? src.textContent.trim() + "\n"
+        : src.innerText.replace(/^(Copy|Copied!)\s*/, "").replace(/[ \t]+/g, " ").trim();
+      copyText(text).then(function () {
+        btn.textContent = "Copied!";
+        btn.classList.add("copied");
+        setTimeout(function () { btn.textContent = "Copy"; btn.classList.remove("copied"); }, 1500);
+      });
+    });
+    panel.classList.add("has-copy");
+    panel.insertBefore(btn, panel.firstChild);
+  });
+})();
+
