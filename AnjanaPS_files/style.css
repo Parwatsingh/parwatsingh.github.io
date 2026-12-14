@@ -260,20 +260,9 @@ a:active { color: var(--highlight); }
 .pub-authors, .pub-title, .pub-venue { display: block; }
 .tab-page[data-page="publications"] ul:not(.pub-list) > li { padding-left: 0.8rem; }
 
-/* award highlight on a publication (e.g. ICDCN 2019 Best Poster Award) */
-.award-badge {
-  display: inline-block;
-  margin-top: 6px;
-  padding: 2px 12px;
-  font-style: normal;
-  font-weight: 500;
-  color: #7a4a00;
-  background: #fff3d6;
-  border: 1px solid #e0a526;
-  border-radius: 999px;
-}
-.award-badge b { color: inherit; }
-.dark-mode .award-badge { color: #ffd27a; background: #3a2c0c; border-color: #b8860b; }
+/* award line on a publication: just a distinct colour */
+.award-note { display: block; color: #b3261e; }
+.dark-mode .award-note { color: #ff8a80; }
 
 /* one-click copy button in the top-right corner of each BibTeX / Abstract panel */
 .copy-btn {
