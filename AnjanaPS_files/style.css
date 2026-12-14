@@ -261,8 +261,8 @@ a:active { color: var(--highlight); }
 .tab-page[data-page="publications"] ul:not(.pub-list) > li { padding-left: 0.8rem; }
 
 /* award line on a publication: just a distinct colour */
-.award-note { display: block; color: #b3261e; }
-.dark-mode .award-note { color: #ff8a80; }
+.award-note { display: block; color: #0f6b4f; }
+.dark-mode .award-note { color: #5cd6a8; }
 
 /* one-click copy button in the top-right corner of each BibTeX / Abstract panel */
 .copy-btn {

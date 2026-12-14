@@ -144,3 +144,28 @@ document.querySelectorAll("ul.pub-list").forEach(function (list) {
   });
 })();
 
+// Auto-close an open BibTeX / Abstract panel once it has been scrolled out of view.
+(function () {
+  var panels = document.querySelectorAll('div.content[id$="-bib-file"], div.content[id^="abstract"]');
+  var pending = false;
+  function check() {
+    pending = false;
+    var vh = window.innerHeight;
+    panels.forEach(function (panel) {
+      if (panel.style.display === "none" || !panel.offsetParent) return;
+      var r = panel.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < vh) return; // still on screen
+      // Keep whatever the reader is looking at in the same place on screen.
+      var anchor = document.elementFromPoint(window.innerWidth / 2, Math.min(vh - 1, 120));
+      var before = anchor ? anchor.getBoundingClientRect().top : 0;
+      panel.style.display = "none";
+      if (anchor) {
+        var shift = anchor.getBoundingClientRect().top - before;
+        if (Math.abs(shift) > 1) window.scrollBy({ top: shift, behavior: "instant" });
+      }
+    });
+  }
+  window.addEventListener("scroll", function () {
+    if (!pending) { pending = true; requestAnimationFrame(check); }
+  }, { passive: true });
+})();
