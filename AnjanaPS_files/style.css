@@ -123,11 +123,11 @@ hr {
 
 ul { padding-left: 2.2rem; }
 li { margin-bottom: 0.7rem; }
-/* the <br/> spacers between list items made full blank lines; li margin spaces them instead */
+/* list spacing */
 ul > br { display: none; }
 li::marker { color: var(--muted); }
 
-/* Publication counters (J3, J2, J1 ...): labels are set by tabs.js, newest gets the highest number */
+/* Publication labels */
 ul.pub-list { list-style: none; padding-left: 3.8rem; }
 ul.pub-list > li { position: relative; }
 ul.pub-list > li::before {
@@ -159,7 +159,7 @@ td, th {
   }
 }
 
-/* Legacy <font color> tags: map them onto the palette */
+/* font colors */
 font[color="#664B50"] { color: var(--highlight); }   /* own name in author lists */
 font[color="#E80000"] { color: var(--alert); }
 
@@ -217,7 +217,7 @@ a:active { color: var(--highlight); }
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-/* Buttons contain <a> and <font color="white">: make them follow the button colour */
+/* button links */
 .buttonnew a,
 .buttonnew a:link,
 .buttonnew a:visited,
@@ -257,15 +257,15 @@ a:active { color: var(--highlight); }
   line-height: 1.6;
 }
 
-/* each paper: authors / title / venue on their own lines */
+/* paper lines */
 .pub-authors, .pub-title, .pub-venue { display: block; }
 .tab-page[data-page="publications"] ul:not(.pub-list) > li { padding-left: 0.8rem; }
 
-/* award line on a publication: just a distinct colour */
+/* award */
 .award-note { display: block; color: #0f6b4f; }
 .dark-mode .award-note { color: #5cd6a8; }
 
-/* one-click copy button in the top-right corner of each BibTeX / Abstract panel */
+/* copy button */
 .copy-btn {
   position: absolute;
   top: 8px;
@@ -351,7 +351,7 @@ a:active { color: var(--highlight); }
   letter-spacing: 0.04em;
 }
 
-/* small screens: the tabs become a strip you swipe sideways */
+/* mobile tabs */
 @media screen and (max-width: 1000px) {
   .topnav-tabs {
     flex: 1;
@@ -359,7 +359,7 @@ a:active { color: var(--highlight); }
     overscroll-behavior-x: contain;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
-    /* fade the edge(s) that have more tabs past them (tabs.js sets the classes) */
+    /* edge fade */
     --fade-l: 0px;
     --fade-r: 28px;
     -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade-l), #000 calc(100% - var(--fade-r)), transparent 100%);
@@ -373,7 +373,7 @@ a:active { color: var(--highlight); }
   .topnav .nav-long { display: none; }
 }
 
-/* arrow after the strip: › slides to more tabs, ‹ (at the end) goes back */
+/* scroll arrow */
 .nav-more { display: none; }
 @media screen and (max-width: 1000px) {
   .nav-more {
@@ -394,7 +394,7 @@ a:active { color: var(--highlight); }
  * HERO SECTION — photo | details | Scholar card
  ********************************************/
 .hero {
-  /* photo and Scholar card share exactly this box (photo is 2074x1788 ≈ 290x250) */
+  /* photo / card size */
   --hero-box-w: 290px;
   --hero-box-h: 250px;
   display: grid;
@@ -439,7 +439,6 @@ a:active { color: var(--highlight); }
 
 /* Profile Photo RESPONSIVE */
 .profile-photo {
-  /* same box as the Scholar card; aspect matches the photo, so nothing is cropped */
   box-sizing: border-box;
   width: var(--hero-box-w);
   height: var(--hero-box-h);
@@ -538,7 +537,7 @@ a:active { color: var(--highlight); }
 .gs-table td { color: var(--text); font-variant-numeric: tabular-nums; }
 .gs-table td.gs-label { text-align: left; color: var(--accent); }
 
-/* bar chart: fixed-height plot, bars in px against a rounded max */
+/* bar chart */
 .gs-chart {
   flex: 1 1 auto;
   display: flex;
@@ -607,7 +606,7 @@ a:active { color: var(--highlight); }
   text-align: right;
 }
 
-/* Tablet: card moves under the details, next to nothing else */
+/* Tablet */
 @media (max-width: 1000px) {
   .hero {
     grid-template-columns: var(--hero-box-w) minmax(0, 1fr);
@@ -617,7 +616,7 @@ a:active { color: var(--highlight); }
   }
 }
 
-/* Phone: single column, photo centred, everything same width */
+/* Phone */
 @media (max-width: 768px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
@@ -626,7 +625,6 @@ a:active { color: var(--highlight); }
 
   .hero-left { justify-self: center; }
 
-  /* photo and card: same width, same 290:250 shape */
   .profile-photo,
   .hero-stats {
     width: 100%;
@@ -727,7 +725,7 @@ a:active { color: var(--highlight); }
  ********************************************/
 .tabs-js .tab-page { display: none; }
 .tabs-js .tab-page.is-active { display: block; }
-/* each tab starts with a divider meant for the long page; not needed as a tab */
+/* hide first divider */
 .tabs-js .tab-page > hr:first-child { display: none; }
 .tabs-js .tab-page:not([data-page="home"]) { padding-top: 12px; }
 
@@ -778,13 +776,13 @@ a:active { color: var(--highlight); }
   border-radius: 999px;
 }
 
-/* Services tab: light divider above each sub-section after the first */
+/* Services dividers */
 [data-page="services"] h5:not(:first-of-type) {
   border-top: 1px solid var(--border);
   padding-top: 1.6rem;
 }
 
-/* Experience tab: vertical timeline, dates in the left gutter */
+/* Experience timeline */
 .xp {
   --xp-gutter: 150px;   /* width of the date column + rail */
   --xp-rail: 128px;     /* x-position of the timeline line */
@@ -864,7 +862,7 @@ a:active { color: var(--highlight); }
 /* Services: TPC / reviewer lists */
 .svc-list li { margin-bottom: 0.45rem; }
 
-/* HOME is the blue block at the left: keep its text white when it's the open tab */
+/* HOME tab */
 .topnav a.active.current,
 .topnav a.active.current:link,
 .topnav a.active.current:visited {

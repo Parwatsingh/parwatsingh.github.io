@@ -1,7 +1,4 @@
-// scholar-card.js
-// Renders the "Cited by" card (Google Scholar style) from window.SCHOLAR_STATS,
-// which scholar.js provides. scholar.js is refreshed by the GitHub Pages
-// workflow (.github/scripts/update_scholar.py). If it is missing, the card stays hidden.
+// Google Scholar "Cited by" card (data: scholar.js)
 
 document.addEventListener("DOMContentLoaded", function () {
   var card = document.getElementById("scholarCard");
@@ -15,8 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
     return e;
   }
 
-  // Round the axis up to a "nice" number (e.g. 78 -> 80 with steps of 20),
-  // so every bar is drawn on the same linear scale.
+  // round axis max up
   function niceScale(max) {
     if (max <= 0) return { top: 1, step: 1 };
     var raw = max / 4;
@@ -79,7 +75,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var years = el("div", "gs-years");
   d.byYear.forEach(function (y) {
-    // Heights are % of the plot, which stretches to fill the card
+    // heights in %
     var h = (y.count / scale.top) * 100;
     var col = el("div", "gs-col");
     col.title = y.year + ": " + y.count + " citations";

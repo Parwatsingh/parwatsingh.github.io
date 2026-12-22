@@ -1,71 +1,10 @@
-# Parwat Singh Anjana — Personal Website
+# parwatsingh.github.io
 
-This repository powers my academic and professional website, hosted at:
+Personal academic website of Parwat Singh Anjana: https://parwatsingh.github.io
 
-**https://parwatsingh.github.io**
+Static HTML/CSS/JS, served with GitHub Pages from the `master` branch.
 
-The site presents my research work, publications, academic background, and ongoing projects in blockchain execution, parallelism, distributed systems, and transactional memory.
+- `index.html` – the page
+- `AnjanaPS_files/` – CSS, JS, images, CVs and papers
 
----
-
-## About the Website
-
-The website is a static site deployed via **GitHub Pages** and generated without any external static-site generator.  
-All content is written in HTML, CSS, and lightweight JavaScript.  
-The goal is to maintain a simple, fast-loading, and easily maintainable academic profile page.
-
-Key sections include:
-
-- Home / Introduction  
-- Education  
-- Publications (Journals, Conferences, Posters)  
-- Professional Experience and Recent Work  
-- Achievements, Services, and Associations  
-- CV and External Research Profiles  
-
----
-
-## Repository Structure
-
-```
-.
-├── index.html              # Main landing page
-├── AnjanaPS_files/         # Static resources (CSS, JS, images, icons)
-├── style.css               # Custom styling
-├── Anjana.js               # JavaScript interactions (menu, toggles)
-```
-
----
-
-## Deployment (GitHub Pages)
-
-The site is deployed using GitHub Pages with:
-
-- Source: `master` branch  
-- Root directory as the publishing source  
-- Optional `.nojekyll` file to disable Jekyll processing
-
-If GitHub Pages requires a build step, Actions must be enabled in:
-
-```
-Settings → Actions → General → Allow all actions
-```
-
-After that, any commit pushed to the `master` branch automatically updates the live website.
-
----
-
-## Contact
-
-For research collaborations, discussions, or academic queries:
-
-- Email: p.anjana@supra.com, anjana.uoh@gmail.com 
-- Google Scholar: https://scholar.google.com/citations?user=XI9eymcAAAAJ  
-- LinkedIn: https://www.linkedin.com/in/parwatsingh/
-
----
-
-## License
-
-Unless otherwise stated, all content is copyright © Parwat Singh Anjana.  
-You may fork or reference this repository for academic or personal use with attribution.
+© Parwat Singh Anjana

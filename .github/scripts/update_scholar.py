@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh AnjanaPS_files/scholar.js from the public Google Scholar profile.
-
-Run by the Pages workflow before each deploy (and on a weekly schedule).
-If Scholar can't be reached or the page layout changed, the existing
-scholar.js is left untouched, so the site always shows the last good numbers.
-"""
+"""Update AnjanaPS_files/scholar.js from Google Scholar."""
 import datetime
 import json
 import pathlib
@@ -29,8 +24,7 @@ def main() -> int:
     since = re.search(r'class="gsc_rsb_sth">\s*(Since \d{4})\s*<', html)
     years = [int(y) for y in re.findall(r'class="gsc_g_t"[^>]*>(\d{4})<', html)]
 
-    # Each bar is <a class="gsc_g_a" style="...z-index:N"><span class="gsc_g_al">C</span></a>.
-    # z-index counts back from the latest year; years with 0 citations have no bar.
+    # per-year bars
     bars = re.findall(
         r'class="gsc_g_a"[^>]*z-index:(\d+)[^>]*>\s*<span class="gsc_g_al">(\d+)<', html
     )

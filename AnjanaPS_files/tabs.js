@@ -1,8 +1,4 @@
-// tabs.js
-// Shows one section of the page at a time, like separate pages.
-// The menu links (#home, #publications, ...) pick the tab; any other
-// #anchor opens the tab that contains it and scrolls to it.
-// Without JavaScript the whole page shows as one long page.
+// Tab navigation
 
 (function () {
   var pages = Array.prototype.slice.call(document.querySelectorAll(".tab-page"));
@@ -16,7 +12,7 @@
     return null;
   }
 
-  // Small screens: the tab links sit in a strip that scrolls sideways.
+  // mobile tab strip
   var strip = document.querySelector(".topnav-tabs");
 
   var more = document.querySelector(".nav-more");
@@ -42,7 +38,7 @@
     });
   }
 
-  // Slide the strip (only the strip, not the page) so the current tab is fully visible.
+  // keep active tab in view
   function revealCurrent() {
     if (!strip || strip.scrollWidth <= strip.clientWidth) return updateFades();
     var a = strip.querySelector("a.current");
@@ -58,7 +54,7 @@
   if (strip) {
     strip.addEventListener("scroll", updateFades, { passive: true });
     window.addEventListener("resize", revealCurrent);
-    // tab widths change once the web font arrives; measure again then
+    // re-measure after fonts load
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(revealCurrent);
     window.addEventListener("load", revealCurrent);
   }
@@ -91,15 +87,14 @@
   }
 
   show(location.hash, false);
-  // A tab link (#services) should open at the top of that tab, not jump
-  // to the heading the way a plain anchor would.
+  // open tab at top
   window.addEventListener("load", function () {
     if (pageByName(location.hash.replace(/^#/, ""))) window.scrollTo({ top: 0, behavior: "instant" });
   });
   window.addEventListener("hashchange", function () { show(location.hash, true); });
 })();
 
-// Number publications per list: the oldest paper is J1/C1, the newest gets the highest number.
+// Publication numbering
 document.querySelectorAll("ul.pub-list").forEach(function (list) {
   var items = list.querySelectorAll(":scope > li");
   items.forEach(function (li, i) {
@@ -107,7 +102,7 @@ document.querySelectorAll("ul.pub-list").forEach(function (list) {
   });
 });
 
-// One-click "Copy" button on every BibTeX and Abstract panel.
+// Copy buttons
 (function () {
   function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
@@ -144,7 +139,7 @@ document.querySelectorAll("ul.pub-list").forEach(function (list) {
   });
 })();
 
-// Auto-close an open BibTeX / Abstract panel once it has been scrolled out of view.
+// Close panels scrolled out of view
 (function () {
   var panels = document.querySelectorAll('div.content[id$="-bib-file"], div.content[id^="abstract"]');
   var pending = false;
@@ -155,7 +150,7 @@ document.querySelectorAll("ul.pub-list").forEach(function (list) {
       if (panel.style.display === "none" || !panel.offsetParent) return;
       var r = panel.getBoundingClientRect();
       if (r.bottom > 0 && r.top < vh) return; // still on screen
-      // Keep whatever the reader is looking at in the same place on screen.
+      // keep scroll position
       var anchor = document.elementFromPoint(window.innerWidth / 2, Math.min(vh - 1, 120));
       var before = anchor ? anchor.getBoundingClientRect().top : 0;
       panel.style.display = "none";

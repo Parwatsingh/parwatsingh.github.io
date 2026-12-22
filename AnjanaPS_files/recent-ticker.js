@@ -1,8 +1,4 @@
-// recent-ticker.js
-// Makes the "Recent!" list scroll slowly upward and loop back from the bottom.
-// The list is duplicated so the loop is seamless; the copy is hidden from
-// screen readers and keyboard. Pauses on hover/focus (CSS). With reduced
-// motion, or if the list fits, it stays a normal (scrollable) box.
+// Auto-scrolling "Recent!" list
 
 document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("recentTicker");
@@ -24,7 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
   copy.querySelectorAll("a, button").forEach(function (el) { el.tabIndex = -1; });
   track.appendChild(copy);
 
-  // The box may be on a hidden tab, so measure whenever it can be seen.
+  // re-measure when the tab becomes visible
   function update() {
     var h = list.offsetHeight;
     if (!h) return; // not visible right now
