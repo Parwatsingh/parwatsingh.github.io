@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&family=Source+Serif+4:wght@600&display=swap" />
 
-  <link rel="stylesheet" type="text/css" href="./AnjanaPS_files/style.css?v=20261215g" />
+  <link rel="stylesheet" type="text/css" href="./AnjanaPS_files/style.css?v=20261223h" />
 
   <!-- Local scripts -->
   <script async src="./AnjanaPS_files/analytics.js"></script>
@@ -50,12 +50,15 @@
 
     <!-- Tabs -->
     <nav class="topnav-tabs" aria-label="Sections">
+      <a href="#research" data-tab="research">RESEARCH</a>
       <a href="#experience" data-tab="experience">EXPERIENCE</a>
-      <a href="#education" data-tab="education">EDUCATION<span class="nav-long"> &amp; ACHIEVEMENTS</span></a>
       <a href="#publications" data-tab="publications">PUBLICATIONS</a>
       <a href="#projects" data-tab="projects">PROJECTS</a>
+      <a href="#education" data-tab="education">EDUCATION</a>
+      <a href="#achievements" data-tab="achievements">ACHIEVEMENTS</a>
       <a href="#services" data-tab="services">SERVICES</a>
       <a href="#association" data-tab="association">ASSOCIATION</a>
+      <a href="#contact" data-tab="contact">CONTACT</a>
     </nav>
     <button class="nav-more" type="button" aria-label="More sections">&#8250;</button>
 
@@ -127,52 +130,13 @@
           </div>
         </div>
 
-        <div class="icon-row">
-          <a
-            class="myclass"
-            href="https://orcid.org/0000-0002-6574-3871"
-            target="_blank"
-            title="Orcid Profile of Anjana Parwat Singh"
-          >
-            <img src="./AnjanaPS_files/orcid.png" alt="ORCID ID Icon" />
-          </a>
-
-          <a
-            class="myclass"
-            href="https://www.researchgate.net/profile/Parwat_Anjana"
-            target="_blank"
-            title="ResearchGate Profile of Anjana Parwat Singh"
-          >
-            <img src="./AnjanaPS_files/rg.png" alt="ResearchGate ID Icon" />
-          </a>
-
-          <a
-            class="myclass"
-            href="https://dblp.org/pers/a/Anjana:Parwat_Singh.html"
-            target="_blank"
-            title="DBLP Profile of Anjana Parwat Singh"
-          >
-            <img src="./AnjanaPS_files/dblp.png" alt="DBLP ID Icon" />
-          </a>
-
-          <a
-            class="myclass"
-            href="https://www.scopus.com/authid/detail.uri?authorId=57191363856"
-            target="_blank"
-            title="Scopus Profile of Anjana Parwat Singh"
-          >
-            <img src="./AnjanaPS_files/scopus.png" alt="Scopus ID Icon" />
-          </a>
-
-          <a
-            class="myclass"
-            href="https://www.linkedin.com/in/parwatsingh/"
-            target="_blank"
-            title="Linkedin Profile of Anjana Parwat Singh"
-          >
-            <img src="./AnjanaPS_files/li.png" alt="Linkedin Icon" />
-          </a>
+        <div class="hero-tags">
+          <a class="pub-tag venue" href="#research">Blockchains</a>
+          <a class="pub-tag venue" href="#research">Parallel Execution</a>
+          <a class="pub-tag venue" href="#research">Transactional Memory</a>
+          <a class="pub-tag venue" href="#research">Distributed Systems</a>
         </div>
+
       </div>
 
       <!-- Google Scholar card -->
@@ -196,8 +160,8 @@
     transactions, taking designs from proof-of-concept to production. I co-designed
     <b>SupraBTM (iBTM)</b>, a Block Transactional Memory–based parallel execution
     engine powering SupraEVM and SupraMoveVM, currently the fastest EVM executor.
-    I also work on adaptive parallel execution, SupraContainers,
-    and large-scale analysis of transaction conflicts across blockchains.
+    I also work on adaptive parallel execution, faster Merkleization of blockchain state,
+    SupraContainers, and large-scale analysis of transaction conflicts across blockchains.
   </p>
 
   <p>
@@ -214,13 +178,64 @@
     <a class="myclass" href="https://uohyd.ac.in" target="_blank">University of Hyderabad</a>
     under
     <a class="myclass" href="https://scis.uohyd.ac.in/~wankarcs/" target="_blank">Dr. Rajeev Wankar</a>.
-    My interests span blockchains, parallel and distributed systems, and
-    software transactional memory. Please see my full
-    <a class="myclass" href="AnjanaPS_files/Anjana_CV_Professional.pdf" target="_blank">professional CV</a>
-    and
-    <a class="myclass" href="AnjanaPS_files/Anjana_CV_Academic.pdf" target="_blank">academic CV</a>
-    for details.
+    My <a class="myclass" href="#research">research interests</a> span blockchains, parallel and distributed systems, and
+    software transactional memory. I am always happy to talk about research and possible collaborations,
+    so feel free to <a class="myclass" href="#contact">get in touch</a>.
   </p>
+
+  <div class="about-actions">
+    <a class="btn btn-primary" href="AnjanaPS_files/Anjana_CV_Professional.pdf" target="_blank">Professional CV</a>
+    <a class="btn btn-primary" href="AnjanaPS_files/Anjana_CV_Academic.pdf" target="_blank">Academic CV</a>
+    <a class="btn btn-outline" href="https://scholar.google.com/citations?user=XI9eymcAAAAJ" target="_blank">Google Scholar</a>
+    <a class="btn btn-outline" href="#publications">Publications</a>
+    <a class="btn btn-outline" href="#research">Research</a>
+    <span class="icon-row">
+          <a
+        class="myclass"
+        href="https://orcid.org/0000-0002-6574-3871"
+        target="_blank"
+        title="Orcid Profile of Anjana Parwat Singh"
+      >
+        <img src="./AnjanaPS_files/orcid.png" alt="ORCID ID Icon" />
+      </a>
+
+      <a
+        class="myclass"
+        href="https://www.researchgate.net/profile/Parwat_Anjana"
+        target="_blank"
+        title="ResearchGate Profile of Anjana Parwat Singh"
+      >
+        <img src="./AnjanaPS_files/rg.png" alt="ResearchGate ID Icon" />
+      </a>
+
+      <a
+        class="myclass"
+        href="https://dblp.org/pers/a/Anjana:Parwat_Singh.html"
+        target="_blank"
+        title="DBLP Profile of Anjana Parwat Singh"
+      >
+        <img src="./AnjanaPS_files/dblp.png" alt="DBLP ID Icon" />
+      </a>
+
+      <a
+        class="myclass"
+        href="https://www.scopus.com/authid/detail.uri?authorId=57191363856"
+        target="_blank"
+        title="Scopus Profile of Anjana Parwat Singh"
+      >
+        <img src="./AnjanaPS_files/scopus.png" alt="Scopus ID Icon" />
+      </a>
+
+      <a
+        class="myclass"
+        href="https://www.linkedin.com/in/parwatsingh/"
+        target="_blank"
+        title="Linkedin Profile of Anjana Parwat Singh"
+      >
+        <img src="./AnjanaPS_files/li.png" alt="Linkedin Icon" />
+      </a>
+    </span>
+  </div>
 
   <hr />
 
@@ -233,25 +248,24 @@
   <div class="recent-track">
   <ul>
     <li>
-      <b>[2027]</b> Honored to serve on the
+      <span class="pub-tag venue">2027</span> Honored to serve on the
       <b>Technical Program Committee</b> of
       <b>IEEE ICBC 2027</b> (IEEE International Conference on Blockchain and Cryptocurrency).
     </li>
     <br />
     <li>
-      <b>[2026]</b> The extended version of our SSS 2025 paper
+      <span class="pub-tag venue">2026</span> The extended version of our SSS 2025 paper
       <i>"Block Transactional Memory: A Complexity Study"</i>
       has been accepted in the <b>Special Issue</b> of the
       <b>Theoretical Computer Science (TCS)</b> journal (Elsevier).
-      [<a
-        class="myclass"
+      <a class="entry-link"
         href="https://www.sciencedirect.com/science/article/pii/S0304397526004706?dgcid=author"
         target="_blank"
-      >Paper</a>]
+      >Paper</a>
     </li>
     <br />
     <li>
-        <b>[2026]</b> Honored to serve on the
+        <span class="pub-tag venue">2026</span> Honored to serve on the
         <b>Technical Program Committees</b> of
         <a href="https://aft.ifca.ai/aft26/index.html">AFT 2026</a> and
         <a href="https://www.marble-conference.org/">MARBLE 2026</a>, and the
@@ -260,7 +274,7 @@
     </li>
     <br />
     <li>
-      <b>[2025]</b> Supra’s parallel execution – currently the
+      <span class="pub-tag venue">2025</span> Supra’s parallel execution – currently the
       <b>fastest EVM executor in the world</b>. The
       $1M open challenge and SupraBTM (iBTM) were covered by major crypto and
       financial news outlets, including
@@ -318,7 +332,7 @@
     <br />
 
     <li>
-      <b>[2025]</b> Paper titled
+      <span class="pub-tag venue">2025</span> Paper titled
       <i>"Block Transactional Memory: A Complexity Study"</i>
       accepted at <b>SSS 2025</b> as a full paper.     
     </li>
@@ -326,28 +340,63 @@
     <br />
 
     <li>
-      <b>[2025]</b> Paper titled
+      <span class="pub-tag venue">2025</span> Paper titled
       <i>"Efficient Parallel Execution of Blockchain Transactions Leveraging Conflict Specifications"</i>
       accepted at <b>AFT 2025</b> as a full paper.
-      [<a
-        class="myclass"
+      <a class="entry-link"
         href="https://www.youtube.com/watch?v=bPOJTA4Pu4M"
         target="_blank"
-      >Video</a>]
+      >Video</a>
     </li>
 
   </ul>
   </div>
   </div>
   <hr />
-  <!-- Last modified -->
-  <div
-  style="text-align:left; margin-top:20px; font-family:Arial, sans-serif;"
->
-  <div style="font-size:11px; color:#333;">
-    | Last modified: 19:13, Tuesday, December 22 2026 (IST) Time in India |
+</section>
+
+<section class="tab-page" data-page="research">
+  <hr />
+  <h4><a name="research">Research Interests</a></h4>
+
+  <p>
+    My research sits where blockchains, concurrency and distributed systems meet: making
+    smart contract execution fast and deterministic, grounding these designs in theory,
+    and checking them against real workloads.
+  </p>
+
+  <div class="highlight-grid">
+    <article class="highlight-card">
+      <span class="highlight-number">01 · PARALLEL EXECUTION</span>
+      <h3>Parallel execution of blockchain transactions</h3>
+      <p>Deterministic parallel execution engines for smart contract platforms (EVM, MoveVM, SVM): conflict specifications, DAG-based scheduling, and adaptive strategies that pick how to execute based on workload contention.</p>
+      <span class="entry-links"><a class="entry-link" href="#AFTAFT2025">AFT 2025</a><a class="entry-link" href="#EuroParSawtooth2023">Euro-Par 2023</a><a class="entry-link" href="#DiPETransCCPE2021">CCPE 2022</a><a class="entry-link" href="#AdaptivePE2026">Adaptive execution</a><a class="entry-link" href="#project-suprabtm">SupraBTM</a></span>
+    </article>
+    <article class="highlight-card">
+      <span class="highlight-number">02 · TRANSACTIONAL MEMORY</span>
+      <h3>Transactional memory and concurrency control</h3>
+      <p>Optimistic and object-based software transactional memory for concurrent smart contracts, and the complexity of block transactional memory.</p>
+      <span class="entry-links"><a class="entry-link" href="#BTMTCS2026">TCS 2026</a><a class="entry-link" href="#BTMSSS2025">SSS 2025</a><a class="entry-link" href="#OptSmartDAPD2021">DAPD 2024</a><a class="entry-link" href="#ObjSCnetys2020">NETYS 2020</a></span>
+    </article>
+    <article class="highlight-card">
+      <span class="highlight-number">03 · INFRASTRUCTURE</span>
+      <h3>Blockchain state and infrastructure</h3>
+      <p>Authenticated state and Merkleization, flat and sharded storage, and execution environments such as SupraContainers.</p>
+      <span class="entry-links"><a class="entry-link" href="#ParallelJMT2026">Parallel JMT</a><a class="entry-link" href="#project-containers">SupraContainers</a></span>
+    </article>
+    <article class="highlight-card">
+      <span class="highlight-number">04 · EMPIRICAL ANALYSIS</span>
+      <h3>Empirical analysis of blockchain workloads</h3>
+      <p>Conflict patterns and available parallelism in historical Ethereum and Solana blocks, measured with transaction-level read–write data.</p>
+      <span class="entry-links"><a class="entry-link" href="#EmpAnalysis2025">Historical conflicts</a></span>
+    </article>
+    <article class="highlight-card">
+      <span class="highlight-number">05 · DISTRIBUTED SYSTEMS</span>
+      <h3>Distributed systems</h3>
+      <p>Geo-replicated data stores and causal consistency, replicated data structures, and self-stabilizing algorithms.</p>
+      <span class="entry-links"><a class="entry-link" href="#CloudMoveTree2022">IEEE CLOUD 2022</a><a class="entry-link" href="#NetysLowStretch2022">NETYS 2022</a><a class="entry-link" href="#CaliberGC2022">Caliber-GC</a></span>
+    </article>
   </div>
-</div>
 </section>
 
 <section class="tab-page" data-page="experience">
@@ -401,8 +450,8 @@
         in historical Ethereum and Solana blocks.</li>
     </ul>
     <div class="project-links">
-      [<a class="myclass" href="#projects">Projects</a>]
-      [<a class="myclass" href="https://supra.com/research-team/parwat-singh/" target="_blank">Supra profile</a>]
+      <a class="entry-link" href="#projects">Projects</a>
+      <a class="entry-link" href="https://supra.com/research-team/parwat-singh/" target="_blank">Supra profile</a>
     </div>
   </div>
 
@@ -426,17 +475,17 @@
         validators to save network-wide work, and includes a secure validator that detects incorrect DAGs
         from malicious block producers. Implemented in Hyperledger Sawtooth, with a 1.58× average
         improvement over serial execution.
-        [<a class="myclass" href="https://link.springer.com/chapter/10.1007/978-3-031-39698-4_13" target="_blank">Euro-Par 2023</a>]</li>
+        <a class="entry-link" href="https://link.springer.com/chapter/10.1007/978-3-031-39698-4_13" target="_blank">Euro-Par 2023</a></li>
       <li><b>Moving elements in a distributed geo-replicated tree.</b> An algorithm for concurrent move
         operations on replicated trees that guarantees eventual consistency without coordination between
         replicas, tolerates network partitions, and prevents cycles with a single compensation operation.
         It achieves 14.6× to 68.19× speedup over the state of the art in geo-replicated settings.
-        [<a class="myclass" href="https://doi.org/10.1109/CLOUD55607.2022.00071" target="_blank">IEEE CLOUD 2022</a>]
-        [<a class="myclass" href="https://doi.org/10.1109/CCGRID54584.2022.00089" target="_blank">CCGrid 2022</a>]</li>
+        <a class="entry-link" href="https://doi.org/10.1109/CLOUD55607.2022.00071" target="_blank">IEEE CLOUD 2022</a>
+        <a class="entry-link" href="https://doi.org/10.1109/CCGRID54584.2022.00089" target="_blank">CCGrid 2022</a></li>
       <li><b>Self-stabilizing low-stretch spanning trees.</b> BuildTree, a silent self-stabilizing protocol
         that builds a spanning tree with low average stretch using Low Diameter Decomposition, the first
         use of self-stabilization to make low-stretch tree constructions fault-tolerant.
-        [<a class="myclass" href="https://link.springer.com/chapter/10.1007/978-3-031-17436-0_9" target="_blank">NETYS 2022</a>]</li>
+        <a class="entry-link" href="https://link.springer.com/chapter/10.1007/978-3-031-17436-0_9" target="_blank">NETYS 2022</a></li>
     </ul>
   </div>
 
@@ -450,14 +499,14 @@
       <div class="xp-date"><span>2017 –</span> <span>2022</span></div>
     </div>
     <ul class="project-points">
-      <li><b>CS5320: Distributed Computing</b> — Spring 2021, 2020; Autumn 2018.</li>
-      <li><b>CS1303: Introduction to Programming Languages</b> — Autumn 2019.</li>
-      <li><b>CS5280: Concurrency Control in Transactional System</b> — Autumn 2021, 2019.</li>
-      <li><b>CS5300: Parallel and Concurrent Programming</b> — Autumn 2020; Spring 2019.</li>
-      <li><b>CS3523: Operating System 2</b> — Spring 2019, 2018.</li>
-      <li><b>CS5530: Basics of BlockChains: Distributed Computing Perspective</b> — Autumn 2018.</li>
-      <li><b>CS3510: Operating System 1</b> — Autumn 2018, Autumn 2017.</li>
-      <li><b>CS2323: Computer Architecture</b> — Autumn 2017.</li>
+      <li>CS5320: Distributed Computing — Spring 2021, 2020; Autumn 2018.</li>
+      <li>CS1303: Introduction to Programming Languages — Autumn 2019.</li>
+      <li>CS5280: Concurrency Control in Transactional System — Autumn 2021, 2019.</li>
+      <li>CS5300: Parallel and Concurrent Programming — Autumn 2020; Spring 2019.</li>
+      <li>CS3523: Operating System 2 — Spring 2019, 2018.</li>
+      <li>CS5530: Basics of BlockChains: Distributed Computing Perspective — Autumn 2018.</li>
+      <li>CS3510: Operating System 1 — Autumn 2018, Autumn 2017.</li>
+      <li>CS2323: Computer Architecture — Autumn 2017.</li>
     </ul>
   </div>
 
@@ -471,8 +520,8 @@
       <div class="xp-date"><span>2015 –</span> <span>2016</span></div>
     </div>
     <ul class="project-points">
-      <li><b><a class="myclass" href="https://web.archive.org/web/20190311013725/http://scis.uohyd.ac.in:80/~wankarcs/index_files/cc-15.html" target="_blank">CS773</a>: Grid and Cloud Computing</b> — Autumn 2016.</li>
-      <li><b>CS751: Parallel Computing</b> — Spring 2015.</li>
+      <li><a class="myclass" href="https://web.archive.org/web/20190311013725/http://scis.uohyd.ac.in:80/~wankarcs/index_files/cc-15.html" target="_blank">CS773</a>: Grid and Cloud Computing — Autumn 2016.</li>
+      <li>CS751: Parallel Computing — Spring 2015.</li>
     </ul>
   </div>
 
@@ -486,31 +535,32 @@
   <!--------------------- Education ---------------->
   <!---------------------------------------------------->
   <h4><a name="education">Education</a></h4>
-  <ul>
-    <li>
-      <b>Doctor of Philosophy</b> in Computer Science (July 2017 – January 2022)
-      from
-      <a class="myclass" href="http://www.iith.ac.in/" target="_blank">
-        Indian Institute of Technology Hyderabad</a>, India.
-      [<a href="AnjanaPS_files/pdf/PhD_Thesis_Parwat_Singh_Anjana.pdf"
-        target="_blank">PhD Thesis</a>]
+  <ul class="entry-list">
+    <li data-from="2017" data-to="– 2022">
+      <span class="pub-tags"><span class="pub-tag venue">Ph.D.</span></span>
+      <span class="entry-title">Doctor of Philosophy in Computer Science</span>
+      <span class="entry-sub"><a class="myclass" href="http://www.iith.ac.in/" target="_blank">Indian Institute of Technology Hyderabad</a>, India</span>
+      <span class="entry-meta">July 2017 – January 2022</span>
+      <span class="entry-links"><a class="entry-link" href="AnjanaPS_files/pdf/PhD_Thesis_Parwat_Singh_Anjana.pdf" target="_blank">PhD Thesis</a></span>
     </li>
-    
-    <br/>
-    
-    <li>
-      <b>Master of Technology</b> in Computer Science (July 2014 – September
-      2016) from<a class="myclass" href="https://www.uohyd.ac.in/" target="_blank">
-        University of Hyderabad</a>, India (8.71 CGPA / 83.88%).
+    <li data-from="2014" data-to="– 2016">
+      <span class="pub-tags"><span class="pub-tag venue">M.Tech</span></span>
+      <span class="entry-title">Master of Technology in Computer Science</span>
+      <span class="entry-sub"><a class="myclass" href="https://www.uohyd.ac.in/" target="_blank">University of Hyderabad</a>, India</span>
+      <span class="entry-meta">July 2014 – September 2016 · 8.71 CGPA / 83.88%</span>
     </li>
-    
-    <br/>
-
-    <li>
-      <b>Bachelor of Technology</b> in Computer Science (July 2007 – April 2011)
-      from <a class="myclass" href="http://www.rtu.ac.in/RTU/" target="_blank">Rajasthan Technical University</a>, India (63.89%).
+    <li data-from="2007" data-to="– 2011">
+      <span class="pub-tags"><span class="pub-tag venue">B.Tech</span></span>
+      <span class="entry-title">Bachelor of Technology in Computer Science</span>
+      <span class="entry-sub"><a class="myclass" href="http://www.rtu.ac.in/RTU/" target="_blank">Rajasthan Technical University</a>, India</span>
+      <span class="entry-meta">July 2007 – April 2011 · 63.89%</span>
     </li>
   </ul>
+</section>
+
+<section class="tab-page" data-page="achievements">
+  <hr />
+
 
 
   <!----------------------------------->
@@ -518,35 +568,36 @@
   <!----------------------------------->
   <h4><a name="achievements">Achievements</a></h4>
 
-  <ul>
-
-    <li>
-        Awarded <b>Institute Postdoctoral Fellowship</b> for 6 months (February 2022 to July 2022) at
-        <a class="myclass" href="http://www.iith.ac.in/" target="_blank">IIT Hyderabad</a>.
+  <ul class="entry-list">
+    <li data-from="2022">
+      <span class="pub-tags"><span class="pub-tag">Fellowship</span></span>
+      <span class="entry-title">Institute Postdoctoral Fellowship</span>
+      <span class="entry-sub"><a class="myclass" href="http://www.iith.ac.in/" target="_blank">IIT Hyderabad</a>, 6 months</span>
+      <span class="entry-meta">February 2022 – July 2022</span>
     </li>
-
-    <li>
-        Won <b>Best Poster Award</b> at the Doctoral Symposium (ICDCN 2019) for the poster
-        <i>Entitling Concurrency to Smart Contracts Using Optimistic Transactional Memory</i>.
-        [<a class="myclass" href="https://web.archive.org/web/2019/https://events.csa.iisc.ac.in/icdcn2019/index.htm" target="_blank">ICDCN 2019</a>]
+    <li data-from="2019">
+      <span class="pub-tags"><span class="pub-tag award">★ Award</span></span>
+      <span class="entry-title">Best Poster Award, ICDCN 2019 Doctoral Symposium</span>
+      <span class="entry-sub">For the poster <i>Entitling Concurrency to Smart Contracts Using Optimistic Transactional Memory</i></span>
+      <span class="entry-links"><a class="entry-link" href="https://web.archive.org/web/2019/https://events.csa.iisc.ac.in/icdcn2019/index.htm" target="_blank">ICDCN 2019</a></span>
     </li>
-
-    <li>
-        Received a <b>Student Grant</b> to participate in the
-        <b>ACM–Microsoft Research Academic Research Summit 2019</b> on Data Science and AI.
-        [<a class="myclass" href="https://www.microsoft.com/en-us/research/event/academic-research-summit-2019-on-data-science-and-ai/" target="_blank">Summit</a>]
+    <li data-from="2019">
+      <span class="pub-tags"><span class="pub-tag">Grant</span></span>
+      <span class="entry-title">Student Grant, ACM–Microsoft Research Academic Research Summit 2019</span>
+      <span class="entry-sub">Data Science and AI</span>
+      <span class="entry-links"><a class="entry-link" href="https://www.microsoft.com/en-us/research/event/academic-research-summit-2019-on-data-science-and-ai/" target="_blank">Summit</a></span>
     </li>
-
-    <li>
-        Qualified <b>UGC NET (India)</b> – December 2015 for Lectureship.
+    <li data-from="2015">
+      <span class="pub-tags"><span class="pub-tag">Exam</span></span>
+      <span class="entry-title">UGC NET (India)</span>
+      <span class="entry-sub">Qualified for Lectureship, December 2015</span>
     </li>
-
-    <li>
-        Qualified <b>GATE (India)</b> for four consecutive years (2014–2017),
-        and awarded the <b>GATE Scholarship</b> for pursuing M.Tech (2014–2016).
+    <li data-from="2014" data-to="– 2017">
+      <span class="pub-tags"><span class="pub-tag">Exam</span><span class="pub-tag">Scholarship</span></span>
+      <span class="entry-title">GATE (India)</span>
+      <span class="entry-sub">Qualified four consecutive years (2014–2017); awarded the GATE Scholarship for the M.Tech (2014–2016)</span>
     </li>
-
-</ul>
+  </ul>
 </section>
 
 <section class="tab-page" data-page="publications">
@@ -557,6 +608,30 @@
   <!-------------------------------------------->
   <h4><a name="publications" marked="1">Publications</a></h4>
 
+<h5>Research Highlights</h5>
+<div class="highlight-grid">
+  <article class="highlight-card">
+    <span class="highlight-number">01 · PARALLEL EXECUTION</span>
+    <h3>Fast, deterministic block execution</h3>
+    <p>Parallel execution engines for blockchain transactions, from conflict specifications to adaptive scheduling, as in SupraBTM. <a href="#AFTAFT2025">Explore publications ↓</a></p>
+  </article>
+  <article class="highlight-card">
+    <span class="highlight-number">02 · TRANSACTIONAL MEMORY</span>
+    <h3>Concurrency theory for smart contracts</h3>
+    <p>Complexity bounds and optimistic transactional memory techniques for executing smart contracts concurrently. <a href="#BTMTCS2026">Explore publications ↓</a></p>
+  </article>
+  <article class="highlight-card">
+    <span class="highlight-number">03 · BLOCKCHAIN INFRASTRUCTURE</span>
+    <h3>Scalable state and scheduling</h3>
+    <p>Parallel Merkle tree construction, DAG-based schedulers, and execution environments for scalable blockchains. <a href="#ParallelJMT2026">Explore publications ↓</a></p>
+  </article>
+  <article class="highlight-card">
+    <span class="highlight-number">04 · DISTRIBUTED SYSTEMS</span>
+    <h3>Replication and fault tolerance</h3>
+    <p>Geo-replicated data stores, replicated trees, and self-stabilizing distributed algorithms. <a href="#CloudMoveTree2022">Explore publications ↓</a></p>
+  </article>
+</div>
+
  <!--------------------------------------->
 <!------Journal Publications------>
 <!--------------------------------------->
@@ -565,7 +640,7 @@
 <li>
     <div class="text-justify" id="BTMTCS2026">
         <span id="BTMTCS2026Span">
-            <span class="pub-authors"><font color="#664B50"><b>Parwat Singh Anjana</b></font>,
+            <span class="pub-authors"><font color="#664B50"><b>Parwat Singh Anjana</b></font>
             and Srivatsan Ravi,</span>
             <span class="pub-title"><b>Block Transactional Memory: A Complexity Study</b>,</span>
             <span class="pub-venue"><i>Theoretical Computer Science (<b>TCS</b>)</i>,
@@ -1002,12 +1077,12 @@
 <li>
     <div class="text-justify" id="BTMSSS2025">
         <span id="BTMSSS2025Span">
-            <span class="pub-authors"><font color="#664B50"><b>Parwat Singh Anjana</b></font>, 
+            <span class="pub-authors"><font color="#664B50"><b>Parwat Singh Anjana</b></font>
             and Srivatsan Ravi,</span>
             <span class="pub-title"><b>Block Transactional Memory: A Complexity Study</b>,</span>
             <span class="pub-venue"><i>
                 In 27th International Symposium on Stabilization, Safety, and Security of Distributed Systems 
-                (<b>SSS 2025</b>), Lecture Notes in Computer Science, Springer, Kathmandu, Nepal, October 2025.
+                (<b>SSS 2025</b>), Lecture Notes in Computer Science, Volume 16350, pages 56–75, Springer, Kathmandu, Nepal, October 2025.
             </i></span>
         </span>
     </div>
@@ -1048,6 +1123,8 @@
   title     = {Block Transactional Memory: A Complexity Study},
   booktitle = {Stabilization, Safety, and Security of Distributed Systems (SSS 2025)},
   series    = {Lecture Notes in Computer Science},
+  volume    = {16350},
+  pages     = {56--75},
   publisher = {Springer},
   year      = {2025},
   doi       = {10.1007/978-3-032-11127-2_6}
@@ -1411,7 +1488,7 @@
             <span class="pub-title"><b>Efficient Concurrent Execution of Smart Contracts in Blockchains using Object-based Transactional Memory</b>,</span>
             <span class="pub-venue"><i>
                 In 8th International Conference on Networked Systems (<b>NETYS 2020</b>), 
-                Marrakech, Morocco, June 2020.
+                Lecture Notes in Computer Science, Volume 12129, pages 77–93, Springer, Marrakech, Morocco, June 2020.
             </i></span>
         </span>
     </div>
@@ -1474,7 +1551,9 @@
 @InProceedings{Anjana2020netysObjSC,
   author    = {Anjana, Parwat Singh and Attiya, Hagit and Kumari, Sweta and Peri, Sathya and Somani, Archit},
   title     = {Efficient Concurrent Execution of Smart Contracts in Blockchains Using Object-Based Transactional Memory},
-  booktitle = {In 8th International Conference on Networked Systems (NETYS)},
+  booktitle = {8th International Conference on Networked Systems (NETYS)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {12129},
   year      = {2021},
   publisher = {Springer International Publishing},
   address   = {Cham},
@@ -1767,7 +1846,7 @@
             <span class="pub-title"><b>Design of a Cloud Brokerage Architecture Using Fuzzy Rough Set Technique</b>,</span>
             <span class="pub-venue"><i>
                 In 11th Multi-disciplinary International Workshop on Artificial Intelligence 
-                (<b>MIWAI 2017</b>), Tungku, Brunei, November 2017.
+                (<b>MIWAI 2017</b>), Lecture Notes in Computer Science, Volume 10607, pages 54–68, Springer, Tungku, Brunei, November 2017.
             </i></span>
         </span>
     </div>
@@ -1800,7 +1879,9 @@
 @InProceedings{Anjana2017miwaiFRSCB,
   author    = {Anjana, Parwat Singh and Wankar, Rajeev and Rao, C. Raghavendra},
   title     = {Design of a Cloud Brokerage Architecture Using Fuzzy Rough Set Technique},
-  booktitle = {Multi-disciplinary Trends in Artificial Intelligence},
+  booktitle = {Multi-disciplinary Trends in Artificial Intelligence (MIWAI 2017)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {10607},
   year      = {2017},
   publisher = {Springer International Publishing},
   address   = {Cham},
@@ -2515,13 +2596,53 @@ function abstractObjSCicdcn2019() {
 
 <section class="tab-page" data-page="projects">
   <hr />
-
-  <!-------------------------------------------->
-  <!---------------- Projects ----------------->
-  <!-------------------------------------------->
   <h4><a name="projects">Projects</a></h4>
+  <p>Click a project to see its details, results and links.</p>
 
-  <div class="project">
+  <div class="project-grid">
+    <a class="project-card" href="#project-merkle">
+      <span class="pub-tags"><span class="pub-tag venue">Storage</span><span class="pub-tag">Ongoing</span></span>
+      <span class="card-title">Breaking the Merkleization Bottleneck</span>
+      <span class="card-sub">Parallel Jellyfish Merkle Tree Construction for EVM Blockchains</span>
+      <span class="card-text">Making state-root computation keep up with parallel execution on EVM blockchains, using a parallel Jellyfish Merkle Tree, flat storage and sharded storage.</span>
+      <span class="card-more">Read more →</span>
+    </a>
+    <a class="project-card" href="#project-supraadaptive">
+      <span class="pub-tags"><span class="pub-tag venue">Parallel Execution</span><span class="pub-tag soon">Coming Soon</span></span>
+      <span class="card-title">SupraAdaptive</span>
+      <span class="card-sub">Workload-adaptive parallel execution engine</span>
+      <span class="card-text">A parallel execution engine for Supra's Multi-VM (EVM, MoveVM and SVM) that picks its execution strategy based on the workload and how much transactions contend.</span>
+      <span class="card-more">Read more →</span>
+    </a>
+    <a class="project-card" href="#project-suprabtm">
+      <span class="pub-tags"><span class="pub-tag venue">Parallel Execution</span><span class="pub-tag award">★ In the news</span></span>
+      <span class="card-title">SupraBTM (iBTM)</span>
+      <span class="card-sub">Block Transactional Memory–based parallel execution engine</span>
+      <span class="card-text">Executes block transactions in parallel using their conflict specifications to avoid wasted re-execution. Integrated into SupraEVM and SupraMoveVM, and currently the fastest EVM executor.</span>
+      <span class="card-more">Read more →</span>
+    </a>
+    <a class="project-card" href="#project-conflicts">
+      <span class="pub-tags"><span class="pub-tag venue">Empirical Study</span><span class="pub-tag">arXiv</span></span>
+      <span class="card-title">Historical Conflict Analysis of Blockchain Transactions</span>
+      <span class="card-sub">Ethereum and Solana, a historical perspective</span>
+      <span class="card-text">A large-scale study of transaction conflicts and available parallelism in historical Ethereum and Solana blocks.</span>
+      <span class="card-more">Read more →</span>
+    </a>
+    <a class="project-card" href="#project-containers">
+      <span class="pub-tags"><span class="pub-tag venue">Parallel Execution</span><span class="pub-tag">Whitepaper</span></span>
+      <span class="card-title">SupraContainers</span>
+      <span class="card-sub">Containerized parallel execution and high-performance network</span>
+      <span class="card-text">AppChain-style Containers on the Supra Layer 1 that keep atomic composability while per-Container batches run in parallel.</span>
+      <span class="card-more">Read more →</span>
+    </a>
+  </div>
+</section>
+
+<section class="tab-page" data-page="project-merkle" data-parent="projects">
+  <hr />
+  <a class="back-link" href="#projects">← All projects</a>
+  <div class="project project-detail">
+    <span class="pub-tags"><span class="pub-tag venue">Storage</span><span class="pub-tag">Ongoing</span></span>
     <div class="project-title">
       Breaking the Merkleization Bottleneck
       <span class="project-sub">Parallel Jellyfish Merkle Tree Construction for EVM Blockchains</span>
@@ -2538,11 +2659,48 @@ function abstractObjSCicdcn2019() {
       Merkleization pipeline, including storage-level optimizations such as
       <b>sharded storage</b>, to further improve performance.
     </p>
-  </div>
 
-  <div class="project">
+    <div class="xp-label">Motivation</div>
+    <p>
+      Work on blockchain throughput has mostly targeted execution and consensus, with parallel
+      transaction execution, DAG-based ordering, and faster virtual machines. However, every block’s
+      state changes must also be Merkleized: its write set is applied to an authenticated tree whose
+      root must be included in the block, a step that lies on the critical path of block production.
+      We show that, when mainnet blocks are replayed, this step can cost more than execution.
+    </p>
+
+    <div class="xp-label">Measurements</div>
+    <p>
+      We replay 25k consecutive Ethereum mainnet blocks on REVM and measure the processing time of
+      each block, from executing its transactions to persisting its tree. With the Merkle Patricia
+      trie (MPT) of Reth, computed by its sequential StateRoot, root construction takes <b>65%</b> of
+      this time on average and transaction execution only <b>19%</b>. With a sequential Jellyfish
+      Merkle tree (JMT), construction takes <b>36%</b> and execution <b>32%</b>. In our replay, even a
+      much faster executor would therefore shorten a block by at most 19% with the MPT.
+    </p>
+
+    <div class="xp-label">Parallel JMT (pJMT)</div>
+    <p>
+      We present <b>parallel JMT (pJMT)</b>, a root-construction engine that parallelizes the
+      standard batched update of the JMT up to a configurable cutoff depth <i>d</i>, yields up to
+      16<sup><i>d</i></sup> independent subtrees, and produces exactly the same output as the
+      sequential algorithm for every <i>d</i>. It records the nodes replaced by each version in a
+      single stale list and stores the tree on 16 shard databases.
+    </p>
+
+    <div class="project-links">
+      <a class="entry-link" href="#ParallelJMT2026">Preprint</a>
+    </div>
+  </div>
+</section>
+
+<section class="tab-page" data-page="project-supraadaptive" data-parent="projects">
+  <hr />
+  <a class="back-link" href="#projects">← All projects</a>
+  <div class="project project-detail">
+    <span class="pub-tags"><span class="pub-tag venue">Parallel Execution</span><span class="pub-tag soon">Coming Soon</span></span>
     <div class="project-title">
-      SupraAdaptive <span class="project-badge">Coming Soon</span>
+      SupraAdaptive
       <span class="project-sub">Workload-adaptive parallel execution engine</span>
     </div>
     <p>
@@ -2550,9 +2708,56 @@ function abstractObjSCicdcn2019() {
       that dynamically selects its execution strategy based on workload characteristics and
       transaction contention patterns.
     </p>
-  </div>
 
-  <div class="project">
+    <div class="xp-label">Motivation</div>
+    <p>
+      Modern blockchain systems are characterized by highly heterogeneous transaction workloads:
+      block sizes vary over time, state-access patterns change as applications evolve, and
+      contention often clusters around a small number of frequently accessed contracts. A single
+      parallel execution strategy, such as naive multi-threading, conflict-graph scheduling, or
+      multi-version execution, cannot perform optimally for all blocks.
+    </p>
+
+    <div class="xp-label">Approach</div>
+    <p>
+      We propose <b>workload-adaptive parallel execution (aiBTM)</b>, a principled execution
+      paradigm that dynamically selects execution strategies per-block, based on the observed
+      transaction conflict characteristics for the block. aiBTM integrates:
+    </p>
+    <ul class="project-points">
+      <li>transaction-level conflict metrics,</li>
+      <li>resource and storage-system profiles, and</li>
+      <li>a rule-based threshold and machine learning decision module,</li>
+    </ul>
+    <p>
+      with the objective of maximizing effective parallelism while preserving deterministic commit
+      semantics and avoiding excessive aborts. Building on conflict-specification-based parallel
+      execution (<a class="myclass" href="#AFTAFT2025">AFT 2025</a>), aiBTM quantifies intra-block
+      conflicts to reduce abort and re-execution costs associated with optimistic execution. A
+      lightweight conflict threshold, computed with minimal overhead, enables the scheduler to
+      adaptively choose between parallel and sequential execution under high contention. To further
+      enhance adaptability, we incorporate a ML-based decision system that continuously refines
+      scheduling policies via a feedback loop over recent execution data.
+    </p>
+
+    <div class="xp-label">Evaluation</div>
+    <p>
+      We conducted extensive experiments to evaluate its effectiveness, including evaluation on the
+      historical workload from Ethereum mainnet. Our evaluations focus on measuring throughput,
+      execution efficiency, and overhead compared to traditional static scheduling techniques.
+    </p>
+
+    <div class="project-links">
+      <a class="entry-link" href="#AdaptivePE2026">Preprint</a>
+    </div>
+  </div>
+</section>
+
+<section class="tab-page" data-page="project-suprabtm" data-parent="projects">
+  <hr />
+  <a class="back-link" href="#projects">← All projects</a>
+  <div class="project project-detail">
+    <span class="pub-tags"><span class="pub-tag venue">Parallel Execution</span><span class="pub-tag award">★ In the news</span></span>
     <div class="project-title">
       SupraBTM (iBTM)
       <span class="project-sub">Block Transactional Memory–based parallel execution engine</span>
@@ -2572,21 +2777,38 @@ function abstractObjSCicdcn2019() {
         (AFT 2025).</li>
       <li>Complexity study of block transactional memory at SSS 2025, extended in
         Theoretical Computer Science (2026).</li>
-      <li>Backed by a <b>$1M open challenge</b> to beat its performance, covered widely by
-        crypto and financial news outlets.</li>
     </ul>
+    <div class="news-box">
+      <span class="news-label">★ In the news</span>
+      <p>Supra backed SupraBTM with a <b>$1M open challenge</b> to beat its parallel EVM execution
+        engine. The challenge and SupraBTM were covered by major crypto and financial news outlets.</p>
+      <span class="entry-links">
+        <a class="entry-link" href="https://hub.supra.com/evm-speed-challenge" target="_blank">$1M challenge</a>
+        <a class="entry-link" href="https://www.theblock.co/press-releases/coinbase-ventures-backed-supra-offers-1m-bounty-to-beat-its-parallel-evm-execution-engine-378893" target="_blank">The Block</a>
+        <a class="entry-link" href="https://www.etf.com/sections/news/coinbase-ventures-backed-supra-offers-1m-bounty-beat-its-parallel-evm-execution" target="_blank">ETF.com</a>
+        <a class="entry-link" href="https://zycrypto.com/coinbase-ventures-backed-supra-expands-beta-bounty-program-offering-1m-bounty/" target="_blank">ZyCrypto</a>
+        <a class="entry-link" href="https://www.kucoin.tr/en/news/flash/supra-expands-supraevm-beta-bounty-program-with-1m-supra-token-reward" target="_blank">KuCoin</a>
+        <a class="entry-link" href="https://phemex.com/news/article/supra-launches-1m-bounty-for-faster-evm-execution-engine-35986" target="_blank">Phemex</a>
+        <a class="entry-link" href="https://www.ainvest.com/news/ceo-1m-bounty-challenges-blockchain-teams-outpace-supra-evm-2511/" target="_blank">Ainvest</a>
+        <a class="entry-link" href="https://coinstats.app/news/d7765b33a51c850c1c101f1d5b189b4d18b79e2ac3efd476e14fe9b15c74fc97_Coinbase-VenturesBacked-Supra-Expands-Beta-Bounty-Program-Offering-1M-Bounty/" target="_blank">CoinStats</a>
+        <a class="entry-link" href="https://supra.com/academy/supra-vs-monad/" target="_blank">Supra vs. Monad</a>
+      </span>
+    </div>
     <div class="project-links">
-      [<a class="myclass" href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2025.29" target="_blank">AFT 2025 paper</a>]
-      [<a class="myclass" href="https://link.springer.com/chapter/10.1007/978-3-032-11127-2_6" target="_blank">SSS 2025 paper</a>]
-      [<a class="myclass" href="https://www.sciencedirect.com/science/article/pii/S0304397526004706?dgcid=author" target="_blank">TCS 2026 paper</a>]
-      [<a class="myclass" href="https://hub.supra.com/evm-speed-challenge" target="_blank">$1M challenge</a>]
-      [<a class="myclass" href="https://www.theblock.co/press-releases/coinbase-ventures-backed-supra-offers-1m-bounty-to-beat-its-parallel-evm-execution-engine-378893" target="_blank">$1M challenge news</a>]
-      [<a class="myclass" href="https://supra.com/academy/supra-parallel-execution-strategy/" target="_blank">Blog-Overview</a>]
-      [<a class="myclass" href="https://supra.com/academy/suprastm-parallel-smart-contract-execution/" target="_blank">Blog-SupraBTM</a>]
+      <a class="entry-link" href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2025.29" target="_blank">AFT 2025 paper</a>
+      <a class="entry-link" href="https://link.springer.com/chapter/10.1007/978-3-032-11127-2_6" target="_blank">SSS 2025 paper</a>
+      <a class="entry-link" href="https://www.sciencedirect.com/science/article/pii/S0304397526004706?dgcid=author" target="_blank">TCS 2026 paper</a>
+      <a class="entry-link" href="https://supra.com/academy/supra-parallel-execution-strategy/" target="_blank">Blog-Overview</a>
+      <a class="entry-link" href="https://supra.com/academy/suprastm-parallel-smart-contract-execution/" target="_blank">Blog-SupraBTM</a>
     </div>
   </div>
+</section>
 
-  <div class="project">
+<section class="tab-page" data-page="project-conflicts" data-parent="projects">
+  <hr />
+  <a class="back-link" href="#projects">← All projects</a>
+  <div class="project project-detail">
+    <span class="pub-tags"><span class="pub-tag venue">Empirical Study</span><span class="pub-tag">arXiv</span></span>
     <div class="project-title">
       Historical Conflict Analysis of Blockchain Transactions
       <span class="project-sub">Ethereum and Solana, a historical perspective</span>
@@ -2604,10 +2826,16 @@ function abstractObjSCicdcn2019() {
         reflecting fundamentally different parallel execution dynamics.</li>
     </ul>
     <div class="project-links">
-      [<a class="myclass" href="https://arxiv.org/abs/2505.05358" target="_blank">arXiv:2505.05358</a>]
+      <a class="entry-link" href="https://arxiv.org/abs/2505.05358" target="_blank">arXiv:2505.05358</a>
     </div>
   </div>
-  <div class="project">
+</section>
+
+<section class="tab-page" data-page="project-containers" data-parent="projects">
+  <hr />
+  <a class="back-link" href="#projects">← All projects</a>
+  <div class="project project-detail">
+    <span class="pub-tags"><span class="pub-tag venue">Parallel Execution</span><span class="pub-tag">Whitepaper</span></span>
     <div class="project-title">
       SupraContainers
       <span class="project-sub">Containerized parallel execution and high-performance network</span>
@@ -2634,16 +2862,13 @@ function abstractObjSCicdcn2019() {
         1.5k tps for SeaLevel (50 consecutive blocks).</li>
     </ul>
     <div class="project-links">
-      [<a class="myclass" href="https://supra.com/documents/Supra-Containers-Whitepaper.pdf" target="_blank">Whitepaper</a>]
-      [<a class="myclass" href="https://supra.com/containers/" target="_blank">Project Page</a>]
-      [<a class="myclass" href="https://www.youtube.com/watch?v=hBNGw_JTaoQ" target="_blank">Talk1</a>]
-      [<a class="myclass" href="https://www.youtube.com/watch?v=epNzyTjPrk4" target="_blank">Talk2</a>]
-      [<a class="myclass" href="https://supra.com/news/supra-containers/" target="_blank">Blog</a>]
+      <a class="entry-link" href="https://supra.com/documents/Supra-Containers-Whitepaper.pdf" target="_blank">Whitepaper</a>
+      <a class="entry-link" href="https://supra.com/containers/" target="_blank">Project Page</a>
+      <a class="entry-link" href="https://www.youtube.com/watch?v=hBNGw_JTaoQ" target="_blank">Talk1</a>
+      <a class="entry-link" href="https://www.youtube.com/watch?v=epNzyTjPrk4" target="_blank">Talk2</a>
+      <a class="entry-link" href="https://supra.com/news/supra-containers/" target="_blank">Blog</a>
     </div>
   </div>
-
-
-  <hr />
 </section>
 
 <section class="tab-page" data-page="services">
@@ -2655,82 +2880,46 @@ function abstractObjSCicdcn2019() {
   <h4><a name="services">Services</a></h4>
 
   <h5>Talks and Activities</h5>
-  <ul>
-
-    <li>
-        Mentor for the course
-        <b>“Blockchain Fundamentals 1”</b> offered by
-        <a class="myclass" href="https://www.web3-talents.com/courses" target="_blank">Web3 Talents</a>,
-        December 2026 – March 2027.
+  <ul class="entry-list">
+    <li data-from="2026" data-to="– 2027">
+      <span class="pub-tags"><span class="pub-tag">Mentoring</span></span>
+      <span class="entry-text">Mentor for the course <b>“Blockchain Fundamentals 1”</b> offered by <a class="myclass" href="https://www.web3-talents.com/courses" target="_blank">Web3 Talents</a>, December 2026 – March 2027.</span>
     </li>
-
-    <li>
-        Delivered a talk on
-        <b>“Blockchain Lab: Hands-on Implementation”</b> during the
-        <b>Workshop on Blockchain and Cloud Security</b>, organized by the School of CSE,
-        <a class="myclass" href="https://xim.edu.in/" target="_blank">XIM University</a>, Bhubaneswar,
-        June 24–28, 2024.
+    <li data-from="2024">
+      <span class="pub-tags"><span class="pub-tag">Talk</span></span>
+      <span class="entry-text">Delivered a talk on <b>“Blockchain Lab: Hands-on Implementation”</b> during the <b>Workshop on Blockchain and Cloud Security</b>, organized by the School of CSE, <a class="myclass" href="https://xim.edu.in/" target="_blank">XIM University</a>, Bhubaneswar, June 24–28, 2024.</span>
     </li>
-
-    <li>
-        Speaker in <b>“The Tech Behind Supra”</b> webinar series, presenting research and engineering
-        insights on blockchain infrastructure and parallel smart contract execution at
-        <a class="myclass" href="https://supra.com/" target="_blank">Supra</a>, May 29, 2024.
-        [<a class="myclass" href="https://www.youtube.com/watch?v=hBNGw_JTaoQ" target="_blank">Talk</a>]
+    <li data-from="2024">
+      <span class="pub-tags"><span class="pub-tag">Webinar</span></span>
+      <span class="entry-text">Speaker in <b>“The Tech Behind Supra”</b> webinar series, presenting research and engineering insights on blockchain infrastructure and parallel smart contract execution at <a class="myclass" href="https://supra.com/" target="_blank">Supra</a>, May 29, 2024.</span>
+      <span class="entry-links"><a class="entry-link" href="https://www.youtube.com/watch?v=hBNGw_JTaoQ" target="_blank">Talk</a></span>
     </li>
-
-    <li>
-        Delivered an expert talk on
-        <b>“Ethereum Blockchain and Smart Contracts”</b> during the Online FDP on
-        <b>“Blockchain Technology and its Current Research Challenges”</b>, organized by
-        <a class="myclass" href="https://www.vce.ac.in/" target="_blank">Vasavi College of Engineering</a>
-        in association with ISOC Hyderabad Chapter, April 29 – May 3, 2024.
+    <li data-from="2024">
+      <span class="pub-tags"><span class="pub-tag">Expert Talk</span></span>
+      <span class="entry-text">Delivered an expert talk on <b>“Ethereum Blockchain and Smart Contracts”</b> during the Online FDP on <b>“Blockchain Technology and its Current Research Challenges”</b>, organized by <a class="myclass" href="https://www.vce.ac.in/" target="_blank">Vasavi College of Engineering</a> in association with ISOC Hyderabad Chapter, April 29 – May 3, 2024.</span>
     </li>
-
-   <li>
-      Invited Speaker at the National Conference on
-      <b>“Use of Smart Contract in Public Procurement and Supply Chain”</b>, 
-      organized by the 
-      <a class="myclass" href="https://www.ajnifm.ac.in/" target="_blank">
-        Arun Jaitley National Institute of Financial Management (AJNIFM),
-      </a> Ministry of Finance, Government of India (March 17–18, 2023).
-      [<a class="myclass" href="https://ajnifm.ac.in/sites/default/files/2025-05/Smart%20Contract%20Conference%2017-18%20March%202023.pdf" target="_blank">Conference</a>]
-      [<a class="myclass" href="https://www.youtube.com/watch?v=O8eEnvwiDQA" target="_blank">Talk</a>]
-   </li>
-
-
-    <li>
-        Delivered a talk on
-        <b>Ethereum Blockchain and Smart Contracts</b> at the
-        <b>TEQIP Workshop on Blockchain Technologies</b>,
-        <a class="myclass" href="http://www.iith.ac.in/" target="_blank">IIT Hyderabad</a>,
-        December 16–20, 2019.
+    <li data-from="2023">
+      <span class="pub-tags"><span class="pub-tag">Invited Talk</span></span>
+      <span class="entry-text">Invited Speaker at the National Conference on <b>“Use of Smart Contract in Public Procurement and Supply Chain”</b>, organized by the <a class="myclass" href="https://www.ajnifm.ac.in/" target="_blank"> Arun Jaitley National Institute of Financial Management (AJNIFM), </a> Ministry of Finance, Government of India (March 17–18, 2023).</span>
+      <span class="entry-links"><a class="entry-link" href="https://ajnifm.ac.in/sites/default/files/2025-05/Smart%20Contract%20Conference%2017-18%20March%202023.pdf" target="_blank">Conference</a><a class="entry-link" href="https://www.youtube.com/watch?v=O8eEnvwiDQA" target="_blank">Talk</a></span>
     </li>
-
-    <li>
-        Co-organized the
-        <b>TEQIP Workshop on Blockchain Technologies</b>
-        at
-        <a class="myclass" href="http://www.iith.ac.in/" target="_blank">IIT Hyderabad</a>,
-        December 16–20, 2019.
+    <li data-from="2019">
+      <span class="pub-tags"><span class="pub-tag">Talk</span></span>
+      <span class="entry-text">Delivered a talk on <b>Ethereum Blockchain and Smart Contracts</b> at the <b>TEQIP Workshop on Blockchain Technologies</b>, <a class="myclass" href="http://www.iith.ac.in/" target="_blank">IIT Hyderabad</a>, December 16–20, 2019.</span>
     </li>
-
-    <li>
-        Served as <b>Student Placement Coordinator</b> at the
-        <a class="myclass" href="http://scis.uohyd.ac.in/" target="_blank">School of Computer and Information Sciences</a>,
-        <a class="myclass" href="https://www.uohyd.ac.in/" target="_blank">University of Hyderabad</a>,
-        July 2015 – July 2016.
+    <li data-from="2019">
+      <span class="pub-tags"><span class="pub-tag">Organizer</span></span>
+      <span class="entry-text">Co-organized the <b>TEQIP Workshop on Blockchain Technologies</b> at <a class="myclass" href="http://www.iith.ac.in/" target="_blank">IIT Hyderabad</a>, December 16–20, 2019.</span>
     </li>
-
-    <li>
-        <b>Coordinator</b> for the
-        <a class="myclass" href="https://www.worksap.com/" target="_blank">
-            Works Applications Co., Ltd.
-        </a>
-        placement drive, Hyderabad, October 18–19, 2015.
+    <li data-from="2015" data-to="– 2016">
+      <span class="pub-tags"><span class="pub-tag">Coordinator</span></span>
+      <span class="entry-text">Served as <b>Student Placement Coordinator</b> at the <a class="myclass" href="http://scis.uohyd.ac.in/" target="_blank">School of Computer and Information Sciences</a>, <a class="myclass" href="https://www.uohyd.ac.in/" target="_blank">University of Hyderabad</a>, July 2015 – July 2016.</span>
     </li>
-
-</ul>
+    <li data-from="2015">
+      <span class="pub-tags"><span class="pub-tag">Coordinator</span></span>
+      <span class="entry-text"><b>Coordinator</b> for the <a class="myclass" href="https://www.worksap.com/" target="_blank"> Works Applications Co., Ltd. </a> placement drive, Hyderabad, October 18–19, 2015.</span>
+    </li>
+  </ul>
 
 
   <!----------------------------------->
@@ -2745,9 +2934,9 @@ function abstractObjSCicdcn2019() {
     PDCRL Lab,
     <a class="myclass" href="http://www.iith.ac.in/" target="_blank">IIT Hyderabad</a>:</p>
   <ul class="svc-list">
-    <li><b>M.Tech:</b> Diksha Sethi, Sachin Rathor, Kunal Jaun</li>
-    <li><b>B.Tech:</b> Sai Ramana Reddy, Sitapara Om, Harshit Patel, Raaghav Ravishankar</li>
-    <li><b>Interns:</b> Adithya Rajesh (NITK), Shailesh Mishra (IIT Kharagpur)</li>
+    <li><b>M.Tech</b>Diksha Sethi, Sachin Rathor, Kunal Jaun</li>
+    <li><b>B.Tech</b>Sai Ramana Reddy, Sitapara Om, Harshit Patel, Raaghav Ravishankar</li>
+    <li><b>Interns</b>Adithya Rajesh (NITK), Shailesh Mishra (IIT Kharagpur)</li>
   </ul>
 
   <!----------------------------------->
@@ -2755,35 +2944,35 @@ function abstractObjSCicdcn2019() {
   <!----------------------------------->
   <h5>Technical Program Committee (TPC) Member</h5>
   <ul class="svc-list">
-    <li><b>CCS</b> – ACM Conference on Computer and Communications Security: <a class="myclass" href="https://www.sigsac.org/ccs/CCS2026/" target="_blank">2026</a> (Demo PC)</li>
-    <li><b>MARBLE</b> – International Conference on Mathematical Research for Blockchain Economy: <a class="myclass" href="https://marble.eai-conferences.org/2027/" target="_blank">2027</a>, <a class="myclass" href="https://www.marble-conference.org/marble2026" target="_blank">2026</a></li>
-    <li><b>AFT</b> – Advances in Financial Technologies: <a class="myclass" href="https://aft.ifca.ai/aft26/index.html" target="_blank">2026</a></li>
-    <li><b>ICBC</b> – IEEE International Conference on Blockchain and Cryptocurrency: 2027, <a class="myclass" href="https://icbc2024.ieee-icbc.org/committees/technical-committee" target="_blank">2024</a> (Invited TPC)</li>
-    <li><b>BIOTC</b> – Blockchain and Internet of Things Conference: <a class="myclass" href="https://www.biotc.net/" target="_blank">2026</a>, <a class="myclass" href="https://www.biotc.net/biotc2025.html" target="_blank">2025</a>, <a class="myclass" href="https://www.biotc.net/biotc2024.html" target="_blank">2024</a>, <a class="myclass" href="https://www.biotc.net/biotc2023.html" target="_blank">2023</a></li>
+    <li><b>CCS</b>ACM Conference on Computer and Communications Security: <a class="myclass" href="https://www.sigsac.org/ccs/CCS2026/" target="_blank">2026</a> (Demo PC)</li>
+    <li><b>MARBLE</b>International Conference on Mathematical Research for Blockchain Economy: <a class="myclass" href="https://marble.eai-conferences.org/2027/" target="_blank">2027</a>, <a class="myclass" href="https://www.marble-conference.org/marble2026" target="_blank">2026</a></li>
+    <li><b>AFT</b>Advances in Financial Technologies: <a class="myclass" href="https://aft.ifca.ai/aft26/index.html" target="_blank">2026</a></li>
+    <li><b>ICBC</b>IEEE International Conference on Blockchain and Cryptocurrency: 2027, <a class="myclass" href="https://icbc2024.ieee-icbc.org/committees/technical-committee" target="_blank">2024</a> (Invited TPC)</li>
+    <li><b>BIOTC</b>Blockchain and Internet of Things Conference: <a class="myclass" href="https://www.biotc.net/" target="_blank">2026</a>, <a class="myclass" href="https://www.biotc.net/biotc2025.html" target="_blank">2025</a>, <a class="myclass" href="https://www.biotc.net/biotc2024.html" target="_blank">2024</a>, <a class="myclass" href="https://www.biotc.net/biotc2023.html" target="_blank">2023</a></li>
   </ul>
 
   <h5>(Sub)Reviewer for Conferences and Journals</h5>
   <div class="xp-label">Conferences</div>
   <ul class="svc-list">
-    <li><b>SIROCCO</b> – International Colloquium on Structural Information and Communication Complexity: <a class="myclass" href="https://cyprusconferences.org/sirocco2027" target="_blank">2027</a></li>
-    <li><b>FC</b> – Financial Cryptography and Data Security: <a class="myclass" href="https://fc25.ifca.ai/" target="_blank">2025</a></li>
-    <li><b>ICDCN</b> – International Conference on Distributed Computing and Networking: <a class="myclass" href="https://www.icdcn2021.net/" target="_blank">2021</a>, <a class="myclass" href="https://web.archive.org/web/20250621145451/http://www.icdcn2020.rf.gd/" target="_blank">2020</a>, <a class="myclass" href="https://web.archive.org/web/2019/https://events.csa.iisc.ac.in/icdcn2019/index.htm" target="_blank">2019</a></li>
-    <li><b>ICDCIT</b> – International Conference on Distributed Computing and Internet Technology: <a class="myclass" href="https://web.archive.org/web/20210125062209/https://icdcit.ac.in/" target="_blank">2021</a>, <a class="myclass" href="https://web.archive.org/web/20191230072244/http://www.icdcit.ac.in/" target="_blank">2020</a>, <a class="myclass" href="https://web.archive.org/web/20190104213234/http://icdcit.ac.in/" target="_blank">2019</a></li>
-    <li><b>CoDS-COMAD</b> – ACM India Joint International Conference on Data Science and Management of Data: <a class="myclass" href="https://ikdd.acm.org/cods-comad/2021/" target="_blank">2021</a>, <a class="myclass" href="https://ikdd.acm.org/cods-comad/2020/" target="_blank">2020</a>, <a class="myclass" href="https://ikdd.acm.org/cods-comad/2019/" target="_blank">2019</a></li>
-    <li><b>COMSNETS</b> – International Conference on Communication Systems and Networks: <a class="myclass" href="https://www.comsnets.org/archive/2019/poster_session.html" target="_blank">2019</a> (Poster Track)</li>
-    <li><b>IndoSys</b> – Indian Symposium on Computer Systems: <a class="myclass" href="http://cds.iisc.ac.in/faculty/simmhan/conf/indosys-2019/" target="_blank">2019</a></li>
+    <li><b>SIROCCO</b>International Colloquium on Structural Information and Communication Complexity: <a class="myclass" href="https://cyprusconferences.org/sirocco2027" target="_blank">2027</a></li>
+    <li><b>FC</b>Financial Cryptography and Data Security: <a class="myclass" href="https://fc25.ifca.ai/" target="_blank">2025</a></li>
+    <li><b>ICDCN</b>International Conference on Distributed Computing and Networking: <a class="myclass" href="https://www.icdcn2021.net/" target="_blank">2021</a>, <a class="myclass" href="https://web.archive.org/web/20250621145451/http://www.icdcn2020.rf.gd/" target="_blank">2020</a>, <a class="myclass" href="https://web.archive.org/web/2019/https://events.csa.iisc.ac.in/icdcn2019/index.htm" target="_blank">2019</a></li>
+    <li><b>ICDCIT</b>International Conference on Distributed Computing and Internet Technology: <a class="myclass" href="https://web.archive.org/web/20210125062209/https://icdcit.ac.in/" target="_blank">2021</a>, <a class="myclass" href="https://web.archive.org/web/20191230072244/http://www.icdcit.ac.in/" target="_blank">2020</a>, <a class="myclass" href="https://web.archive.org/web/20190104213234/http://icdcit.ac.in/" target="_blank">2019</a></li>
+    <li><b>CoDS-COMAD</b>ACM India Joint International Conference on Data Science and Management of Data: <a class="myclass" href="https://ikdd.acm.org/cods-comad/2021/" target="_blank">2021</a>, <a class="myclass" href="https://ikdd.acm.org/cods-comad/2020/" target="_blank">2020</a>, <a class="myclass" href="https://ikdd.acm.org/cods-comad/2019/" target="_blank">2019</a></li>
+    <li><b>COMSNETS</b>International Conference on Communication Systems and Networks: <a class="myclass" href="https://www.comsnets.org/archive/2019/poster_session.html" target="_blank">2019</a> (Poster Track)</li>
+    <li><b>IndoSys</b>Indian Symposium on Computer Systems: <a class="myclass" href="http://cds.iisc.ac.in/faculty/simmhan/conf/indosys-2019/" target="_blank">2019</a></li>
   </ul>
   <div class="xp-label">Journals</div>
   <ul class="svc-list">
-    <li><a class="myclass" href="https://www.springer.com/journal/10257" target="_blank"><b>ISeB</b></a> – Information Systems and e-Business Management</li>
-    <li><a class="myclass" href="https://www.springer.com/journal/236" target="_blank">Acta Informatica</a></li>
-    <li><a class="myclass" href="https://onlinelibrary.wiley.com/journal/10991190" target="_blank"><b>IJNM</b></a> – International Journal of Network Management</li>
-    <li><a class="myclass" href="https://onlinelibrary.wiley.com/journal/15320626" target="_blank"><b>CCPE</b></a> – Concurrency and Computation: Practice and Experience</li>
-    <li><a class="myclass" href="https://www.sciencedirect.com/journal/expert-systems-with-applications" target="_blank"><b>ESWA</b></a> – Expert Systems with Applications</li>
-    <li><a class="myclass" href="https://www.sciencedirect.com/journal/computer-networks" target="_blank">Computer Networks</a></li>
-    <li><a class="myclass" href="https://ieeeaccess.ieee.org/" target="_blank">IEEE Access</a></li>
-    <li><a class="myclass" href="https://www.sciencedirect.com/journal/blockchain-research-and-applications" target="_blank"><b>BCRA</b></a> – Blockchain: Research and Applications</li>
-    <li><a class="myclass" href="https://journals-sol.sbc.org.br/index.php/jisa" target="_blank"><b>JISA</b></a> – Journal of Internet Services and Applications</li>
+    <li><b>ISeB</b><a class="myclass" href="https://www.springer.com/journal/10257" target="_blank">Information Systems and e-Business Management</a></li>
+    <li><b></b><a class="myclass" href="https://www.springer.com/journal/236" target="_blank">Acta Informatica</a></li>
+    <li><b>IJNM</b><a class="myclass" href="https://onlinelibrary.wiley.com/journal/10991190" target="_blank">International Journal of Network Management</a></li>
+    <li><b>CCPE</b><a class="myclass" href="https://onlinelibrary.wiley.com/journal/15320626" target="_blank">Concurrency and Computation: Practice and Experience</a></li>
+    <li><b>ESWA</b><a class="myclass" href="https://www.sciencedirect.com/journal/expert-systems-with-applications" target="_blank">Expert Systems with Applications</a></li>
+    <li><b></b><a class="myclass" href="https://www.sciencedirect.com/journal/computer-networks" target="_blank">Computer Networks</a></li>
+    <li><b></b><a class="myclass" href="https://ieeeaccess.ieee.org/" target="_blank">IEEE Access</a></li>
+    <li><b>BCRA</b><a class="myclass" href="https://www.sciencedirect.com/journal/blockchain-research-and-applications" target="_blank">Blockchain: Research and Applications</a></li>
+    <li><b>JISA</b><a class="myclass" href="https://journals-sol.sbc.org.br/index.php/jisa" target="_blank">Journal of Internet Services and Applications</a></li>
   </ul>
 
 
@@ -2811,43 +3000,94 @@ insights, and discussions have significantly shaped my work in distributed syste
 and high-performance blockchain execution.
 </p>
 
-<ul>
+<ul class="entry-list no-gutter">
     <li>
-        <a class="myclass" href="https://sites.usc.edu/srivatsr/" target="_blank"> Prof. Srivatsan Ravi</a>, Senior Principal Researcher at Supra and Associate Professor at University of Southern California, USA. Email: srivatsr [at] usc [dot] edu
+      <span class="entry-title"><a class="myclass" href="https://sites.usc.edu/srivatsr/" target="_blank">Prof. Srivatsan Ravi</a></span>
+      <span class="entry-sub">Senior Principal Researcher at Supra and Associate Professor at University of Southern California, USA</span>
+      <span class="entry-meta mono">srivatsr [at] usc [dot] edu</span>
     </li>
-
     <li>
-        <a class="myclass" href="https://supra.com/research-team/raghavendra/" target="_blank"> Dr. Raghavendra Ramesh</a>, VP of R&D at Supra. Email: raghavendra [dot] ramesh80 [at] gmail [dot] com
+      <span class="entry-title"><a class="myclass" href="https://supra.com/research-team/raghavendra/" target="_blank">Dr. Raghavendra Ramesh</a></span>
+      <span class="entry-sub">VP of R&D at Supra</span>
+      <span class="entry-meta mono">raghavendra [dot] ramesh80 [at] gmail [dot] com</span>
     </li>
-
     <li>
-        <a class="myclass" href="https://supra.com/research-team/" target="_blank"> Joshua Tobkin (Josh)</a>, CEO at Supra.
+      <span class="entry-title"><a class="myclass" href="https://supra.com/research-team/" target="_blank">Joshua Tobkin (Josh)</a></span>
+      <span class="entry-sub">CEO at Supra</span>
     </li>
-    
     <li>
-        <a class="myclass" href="https://www.iith.ac.in/~sathya_p/" target="_blank"> Prof. Sathya Peri</a>, Professor at Dept. of CSE, Indian Institute of Technology Hyderabad, India. Email: sathya_p [at] cse [dot] iith [dot] ac [dot] in
+      <span class="entry-title"><a class="myclass" href="https://www.iith.ac.in/~sathya_p/" target="_blank">Prof. Sathya Peri</a></span>
+      <span class="entry-sub">Professor at Dept. of CSE, Indian Institute of Technology Hyderabad, India</span>
+      <span class="entry-meta mono">sathya_p [at] cse [dot] iith [dot] ac [dot] in</span>
     </li>
-
     <li>
-        <a class="myclass" href="https://scis.uohyd.ac.in/~wankarcs/" target="_blank"> Prof. Rajeev Wankar</a>, Professor at School of CIS, University of Hyderabad, India. Email: wankarcs [at] uohyd [dot] ac [dot] in
+      <span class="entry-title"><a class="myclass" href="https://scis.uohyd.ac.in/~wankarcs/" target="_blank">Prof. Rajeev Wankar</a></span>
+      <span class="entry-sub">Professor at School of CIS, University of Hyderabad, India</span>
+      <span class="entry-meta mono">wankarcs [at] uohyd [dot] ac [dot] in</span>
     </li>
-
     <li>
-        <a class="myclass" href="https://web.archive.org/web/20200110213439/http://dcis.uohyd.ac.in:80/People/profile/crr_profile.php" target="_blank">Prof. C. Raghavendra Rao</a>, Former Senior Professor at School of CIS, University of Hyderabad, India. Email: crrcs [at] uohyd [dot] ac [dot] in
+      <span class="entry-title"><a class="myclass" href="https://web.archive.org/web/20200110213439/http://dcis.uohyd.ac.in:80/People/profile/crr_profile.php" target="_blank">Prof. C. Raghavendra Rao</a></span>
+      <span class="entry-sub">Former Senior Professor at School of CIS, University of Hyderabad, India</span>
+      <span class="entry-meta mono">crrcs [at] uohyd [dot] ac [dot] in</span>
     </li>
-
     <li>
-        <a class="myclass" href="https://snu.edu.in/faculty/archit-somani/" target="_blank">Prof. Archit Somani</a>, Assistant Professor at Dept. of CSE, Shiv Nadar University, India. Email: archit [dot] somani [at] snu [dot] edu [dot] in
+      <span class="entry-title"><a class="myclass" href="https://snu.edu.in/faculty/archit-somani/" target="_blank">Prof. Archit Somani</a></span>
+      <span class="entry-sub">Assistant Professor at Dept. of CSE, Shiv Nadar University, India</span>
+      <span class="entry-meta mono">archit [dot] somani [at] snu [dot] edu [dot] in</span>
     </li>
-
     <li>
-        <a class="myclass" href="https://snu.edu.in/faculty/sweta-kumari/" target="_blank">Prof. Sweta Kumari</a>, Assistant Professor at Dept. of CSE, Shiv Nadar University, India. Email: sweta [dot] kumari [at] snu [dot] edu [dot] in
+      <span class="entry-title"><a class="myclass" href="https://snu.edu.in/faculty/sweta-kumari/" target="_blank">Prof. Sweta Kumari</a></span>
+      <span class="entry-sub">Assistant Professor at Dept. of CSE, Shiv Nadar University, India</span>
+      <span class="entry-meta mono">sweta [dot] kumari [at] snu [dot] edu [dot] in</span>
     </li>
 </ul>
 </section>
+
+<section class="tab-page" data-page="contact">
+  <hr />
+  <h4><a name="contact">Contact Me</a></h4>
+
+  <p>
+    Email is the best way to reach me.
+  </p>
+
+  <ul class="entry-list no-gutter">
+    <li>
+      <span class="pub-tags"><span class="pub-tag venue">Email</span></span>
+      <span class="entry-title"><a href="mailto:p.anjana@supra.com">p.anjana [at] supra [dot] com</a></span>
+      <span class="entry-sub">Work (Supra)</span>
+    </li>
+    <li>
+      <span class="pub-tags"><span class="pub-tag venue">Email</span></span>
+      <span class="entry-title"><a href="mailto:anjana.uoh@gmail.com">anjana.uoh [at] gmail [dot] com</a></span>
+      <span class="entry-sub">Personal</span>
+    </li>
+    <li>
+      <span class="pub-tags"><span class="pub-tag">Location</span></span>
+      <span class="entry-title">Udaipur, Rajasthan, India (313001)</span>
+      <span class="entry-sub">Indian Standard Time (UTC+5:30)</span>
+    </li>
+    <li>
+      <span class="pub-tags"><span class="pub-tag">Profiles</span></span>
+      <span class="entry-links">
+        <a class="entry-link" href="https://scholar.google.com/citations?user=XI9eymcAAAAJ" target="_blank">Google Scholar</a>
+        <a class="entry-link" href="https://orcid.org/0000-0002-6574-3871" target="_blank">ORCID</a>
+        <a class="entry-link" href="https://dblp.org/pers/a/Anjana:Parwat_Singh.html" target="_blank">DBLP</a>
+        <a class="entry-link" href="https://www.researchgate.net/profile/Parwat_Anjana" target="_blank">ResearchGate</a>
+        <a class="entry-link" href="https://www.scopus.com/authid/detail.uri?authorId=57191363856" target="_blank">Scopus</a>
+        <a class="entry-link" href="https://www.linkedin.com/in/parwatsingh/" target="_blank">LinkedIn</a>
+      </span>
+    </li>
+  </ul>
+</section>
 </main>
 
-<script src="AnjanaPS_files/tabs.js?v=20261215g"></script>
+<footer class="site-footer">
+  <p class="collab-note">Open to academic and industry collaborations on parallel execution, distributed systems, and blockchain research. <a href="#contact">Get in touch.</a></p>
+  <p class="last-modified">© 2026 Dr. Parwat Singh Anjana · Supra · Udaipur, Rajasthan, India · Last modified: 12:00, Wednesday, December 23 2026 (IST)</p>
+</footer>
+
+<script src="AnjanaPS_files/tabs.js?v=20261223h"></script>
 
 </body>
 </html>

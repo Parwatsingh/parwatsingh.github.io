@@ -72,9 +72,11 @@
     if (!page) page = pages[0];
 
     var current = page.getAttribute("data-page");
+    document.body.setAttribute("data-tab", current);
     pages.forEach(function (p) { p.classList.toggle("is-active", p === page); });
+    var navName = page.getAttribute("data-parent") || current;
     links.forEach(function (a) {
-      a.classList.toggle("current", a.getAttribute("data-tab") === current);
+      a.classList.toggle("current", a.getAttribute("data-tab") === navName);
     });
 
     revealCurrent();
@@ -163,4 +165,50 @@ document.querySelectorAll("ul.pub-list").forEach(function (list) {
   window.addEventListener("scroll", function () {
     if (!pending) { pending = true; requestAnimationFrame(check); }
   }, { passive: true });
+})();
+
+// Publication entries
+(function () {
+  var TYPES = { J: "Journal", C: "Conference", S: "Short Paper", P: "Preprint" };
+  document.querySelectorAll("ul.pub-list").forEach(function (list) {
+    var prefix = list.dataset.prefix;
+    list.querySelectorAll(":scope > li").forEach(function (li) {
+      var venue = li.querySelector(".pub-venue");
+      var box = li.querySelector(".pub-title") && li.querySelector(".pub-title").parentNode;
+      if (!box) return;
+      var vtext = venue ? venue.textContent : "";
+      var years = vtext.match(/\b(19|20)\d{2}\b/g) || [];
+      var year = years.length ? Math.max.apply(null, years.map(Number)) : "";
+      li.setAttribute("data-year", year);
+
+      // trailing commas
+      [".pub-title", ".pub-authors"].forEach(function (sel) {
+        var el = li.querySelector(sel);
+        var last = el && el.lastChild;
+        if (last && last.nodeType === 3) last.nodeValue = last.nodeValue.replace(/,\s*$/, "");
+      });
+
+      var tags = document.createElement("span");
+      tags.className = "pub-tags";
+      function tag(text, cls) {
+        var t = document.createElement("span");
+        t.className = "pub-tag" + (cls ? " " + cls : "");
+        t.textContent = text;
+        tags.appendChild(t);
+      }
+      tag(TYPES[prefix] || "", "type-" + prefix);
+      var vb = venue && venue.querySelector("b");
+      if (vb) {
+        var v = vb.textContent.trim();
+        tag(/\d{4}/.test(v) ? v : v + " " + year, "venue");
+      } else if (/\(([A-Z][A-Za-z-]{1,9})\)/.test(vtext)) {
+        tag(vtext.match(/\(([A-Z][A-Za-z-]{1,9})\)/)[1] + " " + year, "venue");
+      } else if (/arxiv/i.test(vtext)) {
+        tag("arXiv", "venue");
+      }
+      var award = li.querySelector(".award-note b");
+      if (award) tag("★ " + award.textContent.replace(/^\S+\s+\d{4}\s+/, ""), "award");
+      box.insertBefore(tags, box.firstChild);
+    });
+  });
 })();
