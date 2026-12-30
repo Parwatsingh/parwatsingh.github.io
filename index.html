@@ -160,7 +160,7 @@
     transactions, taking designs from proof-of-concept to production. I co-designed
     <b>SupraBTM (iBTM)</b>, a Block Transactional Memory–based parallel execution
     engine powering SupraEVM and SupraMoveVM, currently the fastest EVM executor.
-    I also work on adaptive parallel execution, faster Merkleization of blockchain state,
+    I also work on adaptive parallel execution, state commitments for SupraEVM and SupraMoveVM,
     SupraContainers, and large-scale analysis of transaction conflicts across blockchains.
   </p>
 
@@ -381,8 +381,8 @@
     <article class="highlight-card">
       <span class="highlight-number">03 · INFRASTRUCTURE</span>
       <h3>Blockchain state and infrastructure</h3>
-      <p>Authenticated state and Merkleization, flat and sharded storage, and execution environments such as SupraContainers.</p>
-      <span class="entry-links"><a class="entry-link" href="#ParallelJMT2026">Parallel JMT</a><a class="entry-link" href="#project-containers">SupraContainers</a></span>
+      <p>State commitments for SupraEVM and SupraMoveVM, flat and sharded storage, and execution environments such as SupraContainers.</p>
+      <span class="entry-links"><a class="entry-link" href="#project-state">State commitments</a><a class="entry-link" href="#project-containers">SupraContainers</a></span>
     </article>
     <article class="highlight-card">
       <span class="highlight-number">04 · EMPIRICAL ANALYSIS</span>
@@ -429,8 +429,8 @@
         Science, 2026).</li>
       <li>Developed <b>SupraAdaptive</b>, a parallel execution engine that dynamically selects its execution
         strategy based on workload characteristics and transaction contention patterns.</li>
-      <li>Parallel Jellyfish Merkle Tree construction, a flat storage design and an optimized Merkleization
-        pipeline for EVM blockchains.</li>
+      <li>Working on <b>state commitments</b> for SupraEVM and SupraMoveVM: parallel Merkle tree
+        construction, a flat storage design and an optimized state-root pipeline.</li>
       <li>Contributed to <b>SupraContainers</b>, enabling scalable execution environments for blockchain
         workloads.</li>
     </ul>
@@ -623,7 +623,7 @@
   <article class="highlight-card">
     <span class="highlight-number">03 · BLOCKCHAIN INFRASTRUCTURE</span>
     <h3>Scalable state and scheduling</h3>
-    <p>Parallel Merkle tree construction, DAG-based schedulers, and execution environments for scalable blockchains. <a href="#ParallelJMT2026">Explore publications ↓</a></p>
+    <p>State commitments, DAG-based schedulers, and execution environments for scalable blockchains. <a href="#project-state">See project →</a></p>
   </article>
   <article class="highlight-card">
     <span class="highlight-number">04 · DISTRIBUTED SYSTEMS</span>
@@ -2455,18 +2455,6 @@ function abstractObjSCicdcn2019() {
 <ul class="pub-list" data-prefix="P">
 
 <li>
-  <div class="text-justify" id="ParallelJMT2026">
-    <span id="ParallelJMT2026Span">
-            <span class="pub-authors"><font color="#664B50"><b>Parwat Singh Anjana</b></font> and Rohit Kapoor,</span>
-            <span class="pub-title"><b>Breaking the Merkleization Bottleneck: Parallel Jellyfish Merkle Tree Construction</b>,</span>
-            <span class="pub-venue">2026.</span>
-        </span>
-  </div>
-</li>
-
-<br/>
-
-<li>
   <div class="text-justify" id="EmpAnalysis2025">
     <span id="EmpAnalysis2025Span">
             <span class="pub-authors"><font color="#664B50"><b>Parwat Singh Anjana</b></font>, Srivatsan Ravi, and Maurice Herlihy,</span>
@@ -2589,11 +2577,11 @@ function abstractObjSCicdcn2019() {
   <p>Click a project to see its details, results and links.</p>
 
   <div class="project-grid">
-    <a class="project-card" href="#project-merkle">
+    <a class="project-card" href="#project-state">
       <span class="pub-tags"><span class="pub-tag venue">Storage</span><span class="pub-tag">Ongoing</span></span>
-      <span class="card-title">Breaking the Merkleization Bottleneck</span>
-      <span class="card-sub">Parallel Jellyfish Merkle Tree Construction for EVM Blockchains</span>
-      <span class="card-text">Making state-root computation keep up with parallel execution on EVM blockchains, using a parallel Jellyfish Merkle Tree, flat storage and sharded storage.</span>
+      <span class="card-title">State Commitments</span>
+      <span class="card-sub">Authenticated state for SupraEVM and SupraMoveVM</span>
+      <span class="card-text">Making state-root computation keep up with parallel execution in SupraEVM and SupraMoveVM, using parallel Merkle tree construction, flat storage and sharded storage.</span>
       <span class="card-more">Read more →</span>
     </a>
     <a class="project-card" href="#project-supraadaptive">
@@ -2627,59 +2615,26 @@ function abstractObjSCicdcn2019() {
   </div>
 </section>
 
-<section class="tab-page" data-page="project-merkle" data-parent="projects">
+<section class="tab-page" data-page="project-state" data-parent="projects">
   <hr />
   <a class="back-link" href="#projects">← All projects</a>
   <div class="project project-detail">
     <span class="pub-tags"><span class="pub-tag venue">Storage</span><span class="pub-tag">Ongoing</span></span>
     <div class="project-title">
-      Breaking the Merkleization Bottleneck
-      <span class="project-sub">Parallel Jellyfish Merkle Tree Construction for EVM Blockchains</span>
+      State Commitments
+      <span class="project-sub">Authenticated state for SupraEVM and SupraMoveVM</span>
     </div>
     <p>
       After a block executes, its state updates must be committed to an authenticated
-      state tree and a new state root computed (Merkleization). As parallel execution makes
-      transaction processing faster, this step becomes a growing share of block processing
-      time on EVM blockchains. In this project, we study the
-      <b>Merkle Patricia Trie (MPT)</b> used by EVM chains and the
-      <b>Jellyfish Merkle Tree (JMT)</b>, the sparse, versioned Merkle tree originally built
-      for Aptos, and design a <b>parallel JMT</b> for EVM blockchains. We also introduced a
-      <b>flat storage</b> design for faster execution, and are optimizing the end-to-end
-      Merkleization pipeline, including storage-level optimizations such as
-      <b>sharded storage</b>, to further improve performance.
+      state tree and a new state root computed. As parallel execution makes transaction
+      processing faster, this step becomes a growing share of block processing time.
+      In this project, we work on the state commitment layer of <b>SupraEVM</b> and
+      <b>SupraMoveVM</b>: we study authenticated data structures such as the
+      <b>Merkle Patricia Trie (MPT)</b> and the <b>Jellyfish Merkle Tree (JMT)</b>, design
+      <b>parallel Merkle tree construction</b>, and introduced a <b>flat storage</b> design for
+      faster execution. We are optimizing the end-to-end state-root pipeline, including
+      storage-level optimizations such as <b>sharded storage</b>, to further improve performance.
     </p>
-
-    <div class="xp-label">Motivation</div>
-    <p>
-      Work on blockchain throughput has mostly targeted execution and consensus, with parallel
-      transaction execution, DAG-based ordering, and faster virtual machines. However, every block’s
-      state changes must also be Merkleized: its write set is applied to an authenticated tree whose
-      root must be included in the block, a step that lies on the critical path of block production.
-      We show that, when mainnet blocks are replayed, this step can cost more than execution.
-    </p>
-
-    <div class="xp-label">Measurements</div>
-    <p>
-      We replay 25k consecutive Ethereum mainnet blocks on REVM and measure the processing time of
-      each block, from executing its transactions to persisting its tree. With the Merkle Patricia
-      trie (MPT) of Reth, computed by its sequential StateRoot, root construction takes <b>65%</b> of
-      this time on average and transaction execution only <b>19%</b>. With a sequential Jellyfish
-      Merkle tree (JMT), construction takes <b>36%</b> and execution <b>32%</b>. In our replay, even a
-      much faster executor would therefore shorten a block by at most 19% with the MPT.
-    </p>
-
-    <div class="xp-label">Parallel JMT (pJMT)</div>
-    <p>
-      We present <b>parallel JMT (pJMT)</b>, a root-construction engine that parallelizes the
-      standard batched update of the JMT up to a configurable cutoff depth <i>d</i>, yields up to
-      16<sup><i>d</i></sup> independent subtrees, and produces exactly the same output as the
-      sequential algorithm for every <i>d</i>. It records the nodes replaced by each version in a
-      single stale list and stores the tree on 16 shard databases.
-    </p>
-
-    <div class="project-links">
-      <a class="entry-link" href="#ParallelJMT2026">Preprint</a>
-    </div>
   </div>
 </section>
 
@@ -3073,7 +3028,7 @@ and high-performance blockchain execution.
 
 <footer class="site-footer">
   <p class="collab-note">Open to academic and industry collaborations on parallel execution, distributed systems, and blockchain research. <a href="#contact">Get in touch.</a></p>
-  <p class="last-modified">© 2026 Dr. Parwat Singh Anjana · Supra · Udaipur, Rajasthan, India · Last modified: 10:00, Monday, December 28 2026 (IST)</p>
+  <p class="last-modified">© 2026 Dr. Parwat Singh Anjana · Supra · Udaipur, Rajasthan, India · Last modified: 12:07, Wednesday, December 30 2026 (IST)</p>
 </footer>
 
 <script src="AnjanaPS_files/tabs.js?v=20261223h"></script>
