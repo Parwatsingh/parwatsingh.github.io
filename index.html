@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&family=Source+Serif+4:wght@600&display=swap" />
 
-  <link rel="stylesheet" type="text/css" href="./AnjanaPS_files/style.css?v=20261223h" />
+  <link rel="stylesheet" type="text/css" href="./AnjanaPS_files/style.css?v=20261231d" />
 
   <!-- Local scripts -->
   <script async src="./AnjanaPS_files/analytics.js"></script>
@@ -2635,6 +2635,20 @@ function abstractObjSCicdcn2019() {
       faster execution. We are optimizing the end-to-end state-root pipeline, including
       storage-level optimizations such as <b>sharded storage</b>, to further improve performance.
     </p>
+    <div class="paper-figs">
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/state-block-time-all.png" target="_blank"><img src="AnjanaPS_files/figures/state-block-time-all.png" alt="Mean per-block time by phase for six state commitment systems" loading="lazy" /></a>
+        <figcaption>Where a block’s time goes over 25k Ethereum mainnet blocks, for all six systems: root construction takes 65% of the block time with Reth’s MPT, but only 5% with pJMT (54.6 ms per block). <span class="fig-src">Source: <a class="myclass" href="https://arxiv.org/abs/2612.47003" target="_blank">arXiv:2612.47003</a>, Fig. 9 (appendix).</span></figcaption>
+      </figure>
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/state-speedup.png" target="_blank"><img src="AnjanaPS_files/figures/state-speedup.png" alt="Distribution of the per-block construction speedup of pJMT over other systems" loading="lazy" /></a>
+        <figcaption>Per-block root-construction speedup of parallel JMT (pJMT) on historical Ethereum blocks; the labels are median speedups, from 1.4× over the sharded Aptos JMT to 40.6× over Reth’s MPT. <span class="fig-src">Source: <a class="myclass" href="https://arxiv.org/abs/2612.47003" target="_blank">arXiv:2612.47003</a>, Fig. 3.</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="project-links">
+      <a class="entry-link" href="https://arxiv.org/abs/2612.47003" target="_blank">arXiv:2612.47003</a>
+    </div>
   </div>
 </section>
 
@@ -2706,22 +2720,6 @@ function abstractObjSCicdcn2019() {
       SupraBTM (iBTM)
       <span class="project-sub">Block Transactional Memory–based parallel execution engine</span>
     </div>
-    <p>
-      SupraBTM executes the transactions of a block in parallel on multicore validators
-      while guaranteeing the same result as sequential execution. Unlike plain STM
-      approaches such as Block-STM, it leverages the <b>conflict specifications</b> of
-      transactions to schedule them and avoid wasted re-execution. It is integrated into
-      both <b>SupraEVM</b> and <b>SupraMoveVM</b>, with ongoing work for Solana SVM, and is
-      currently the fastest EVM executor.
-    </p>
-    <ul class="project-points">
-      <li>On historical workloads, iBTM reaches up to <b>2.43×</b> speedup over sequential
-        execution. On synthetic workloads, it achieves up to <b>1.75×</b> over sequential and up to
-        <b>1.33×</b> over the state-of-the-art Parallel-EVM (PEVM), averaging <b>1.24×</b> over PEVM
-        (AFT 2025).</li>
-      <li>Complexity study of block transactional memory at SSS 2025, extended in
-        Theoretical Computer Science (2026).</li>
-    </ul>
     <div class="news-box">
       <span class="news-label">★ In the news</span>
       <p>Supra backed SupraBTM with a <b>$1M open challenge</b> to beat its parallel EVM execution
@@ -2738,6 +2736,33 @@ function abstractObjSCicdcn2019() {
         <a class="entry-link" href="https://supra.com/academy/supra-vs-monad/" target="_blank">Supra vs. Monad</a>
       </span>
     </div>
+    <p>
+      SupraBTM executes the transactions of a block in parallel on multicore validators
+      while guaranteeing the same result as sequential execution. Unlike plain STM
+      approaches such as Block-STM, it leverages the <b>conflict specifications</b> of
+      transactions to schedule them and avoid wasted re-execution. It is integrated into
+      both <b>SupraEVM</b> and <b>SupraMoveVM</b>, with ongoing work for Solana SVM, and is
+      currently the fastest EVM executor.
+    </p>
+    <ul class="project-points">
+      <li>On historical workloads, iBTM reaches up to <b>2.43×</b> speedup over sequential
+        execution. On synthetic workloads, it achieves up to <b>1.75×</b> over sequential and up to
+        <b>1.33×</b> over the state-of-the-art Parallel-EVM (PEVM), averaging <b>1.24×</b> over PEVM
+        (AFT 2025).</li>
+      <li>Complexity study of block transactional memory at SSS 2025, extended in
+        Theoretical Computer Science (2026).</li>
+    </ul>
+    <div class="paper-figs">
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/btm-conflict-spec.png" target="_blank"><img src="AnjanaPS_files/figures/btm-conflict-spec.png" alt="Sequential versus parallel execution of four transactions using conflict specifications" loading="lazy" /></a>
+        <figcaption>Leveraging conflict specifications: (a) sequential execution in preset order; (b) transactions that do not conflict run in parallel, while T<sub>4</sub> waits for the transactions it conflicts with. <span class="fig-src">Source: <a class="myclass" href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2025.29" target="_blank">AFT 2025</a>, Fig. 2.</span></figcaption>
+      </figure>
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/btm-erc20.png" target="_blank"><img src="AnjanaPS_files/figures/btm-erc20.png" alt="Throughput and latency on the ERC-20 transfer workload" loading="lazy" /></a>
+        <figcaption>ERC-20 transfer workload (10k transactions per block): throughput and latency of sequential execution, PEVM and the BTM executors, (a) as threads increase and (b) as contention changes. <span class="fig-src">Source: <a class="myclass" href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2025.29" target="_blank">AFT 2025</a>, Fig. 3.</span></figcaption>
+      </figure>
+    </div>
+
     <div class="project-links">
       <a class="entry-link" href="https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.AFT.2025.29" target="_blank">AFT 2025 paper</a>
       <a class="entry-link" href="https://link.springer.com/chapter/10.1007/978-3-032-11127-2_6" target="_blank">SSS 2025 paper</a>
@@ -2769,6 +2794,17 @@ function abstractObjSCicdcn2019() {
       <li>Solana blocks contain much longer conflict chains on average (~58% vs ~18% in Ethereum),
         reflecting fundamentally different parallel execution dynamics.</li>
     </ul>
+    <div class="paper-figs">
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/conflicts-models.png" target="_blank"><img src="AnjanaPS_files/figures/conflicts-models.png" alt="Transaction execution in Ethereum and Solana" loading="lazy" /></a>
+        <figcaption>The same three transfers executed in Ethereum’s read-write-oblivious sequential model and in Solana’s read-write-aware parallel model. <span class="fig-src">Source: <a class="myclass" href="https://arxiv.org/abs/2505.05358" target="_blank">arXiv:2505.05358</a>, Fig. 1.</span></figcaption>
+      </figure>
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/conflicts-eth-sol.png" target="_blank"><img src="AnjanaPS_files/figures/conflicts-eth-sol.png" alt="Conflict metrics for Ethereum and Solana over 1000 recent blocks" loading="lazy" /></a>
+        <figcaption>Ethereum versus Solana over 1000 recent blocks: Ethereum has more independent transactions (112 vs. 29) and much shorter conflict chains (15 vs. 109). <span class="fig-src">Source: <a class="myclass" href="https://arxiv.org/abs/2505.05358" target="_blank">arXiv:2505.05358</a>, Fig. 9.</span></figcaption>
+      </figure>
+    </div>
+
     <div class="project-links">
       <a class="entry-link" href="https://arxiv.org/abs/2505.05358" target="_blank">arXiv:2505.05358</a>
     </div>
@@ -2805,6 +2841,17 @@ function abstractObjSCicdcn2019() {
       <li>On historical Solana blocks, about <b>3.4k tps</b> vs. about 642 tps for Block-STM and
         1.5k tps for SeaLevel (50 consecutive blocks).</li>
     </ul>
+    <div class="paper-figs">
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/containers-overview.png" target="_blank"><img src="AnjanaPS_files/figures/containers-overview.png" alt="Supra Containers on the Supra Layer 1" loading="lazy" /></a>
+        <figcaption>Containers on the Supra Layer 1: each Container groups its own contracts, while cross-Container calls and the public default Container keep everything composable. <span class="fig-src">Source: <a class="myclass" href="https://supra.com/documents/Supra-Containers-Whitepaper.pdf" target="_blank">Supra Containers whitepaper</a>, Fig. 2.</span></figcaption>
+      </figure>
+      <figure class="paper-fig">
+        <a class="fig-img" href="AnjanaPS_files/figures/containers-throughput.png" target="_blank"><img src="AnjanaPS_files/figures/containers-throughput.png" alt="Throughput of Supra-WSQ, Block-STM, SeaLevel and sequential execution" loading="lazy" /></a>
+        <figcaption>High-conflict synthetic workload: the Supra work-sharing queue (Supra-WSQ) reaches about 98k tps at 24 threads, against about 48k for Block-STM and 52k for SeaLevel. <span class="fig-src">Source: <a class="myclass" href="https://supra.com/documents/Supra-Containers-Whitepaper.pdf" target="_blank">Supra Containers whitepaper</a>, Fig. 4.</span></figcaption>
+      </figure>
+    </div>
+
     <div class="project-links">
       <a class="entry-link" href="https://supra.com/documents/Supra-Containers-Whitepaper.pdf" target="_blank">Whitepaper</a>
       <a class="entry-link" href="https://supra.com/containers/" target="_blank">Project Page</a>
@@ -3028,10 +3075,10 @@ and high-performance blockchain execution.
 
 <footer class="site-footer">
   <p class="collab-note">Open to academic and industry collaborations on parallel execution, distributed systems, and blockchain research. <a href="#contact">Get in touch.</a></p>
-  <p class="last-modified">© 2026 Dr. Parwat Singh Anjana · Supra · Udaipur, Rajasthan, India · Last modified: 10:00, Thursday, December 31 2026 (IST)</p>
+  <p class="last-modified">© 2026 Dr. Parwat Singh Anjana · Supra · Udaipur, Rajasthan, India · Last modified: 12:55, Thursday, December 31 2026 (IST)</p>
 </footer>
 
-<script src="AnjanaPS_files/tabs.js?v=20261223h"></script>
+<script src="AnjanaPS_files/tabs.js?v=20261231d"></script>
 
 </body>
 </html>
